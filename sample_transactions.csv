@@ -1,0 +1,858 @@
+TransactionID,CustomerID,Date,Amount,TransactionType,Country,CounterpartyCountry,CustomerRiskLevel,PEPStatus
+TXN000772,CUST1057,2025-11-01 00:42:00,319.96,transfer,India,North Korea,Low,No
+TXN000622,CUST1047,2025-11-01 21:24:00,1269.54,deposit,Netherlands,Canada,Medium,No
+TXN000668,CUST1050,2025-11-01 22:36:00,876.34,deposit,Singapore,Singapore,Low,No
+TXN000244,CUST1017,2025-11-02 05:55:00,905.13,withdrawal,Brazil,Mexico,High,No
+TXN000726,CUST1055,2025-11-03 07:16:00,456.18,transfer,Germany,Canada,Low,No
+TXN000673,CUST1051,2025-11-03 08:13:00,1510.9,withdrawal,Netherlands,UAE,Low,No
+TXN000725,CUST1055,2025-11-03 15:58:00,209.52,transfer,Germany,Turkey,Low,No
+TXN000481,CUST1034,2025-11-03 22:10:00,246.27,transfer,Mexico,British Virgin Islands,Low,No
+TXN000474,CUST1034,2025-11-04 00:33:00,2720.0,withdrawal,Mexico,Sweden,Low,No
+TXN000638,CUST1048,2025-11-04 01:53:00,1002.93,deposit,Australia,France,Low,No
+TXN000458,CUST1033,2025-11-04 06:59:00,16727.87,deposit,Brazil,Mexico,Low,No
+TXN000603,CUST1044,2025-11-04 22:08:00,3704.28,withdrawal,Australia,Germany,Medium,No
+TXN000015,CUST1001,2025-11-05 03:59:00,1493.77,deposit,Sweden,Canada,Medium,Yes
+TXN000381,CUST1025,2025-11-05 11:21:00,383.47,transfer,Turkey,Australia,High,Yes
+TXN000387,CUST1025,2025-11-05 14:20:00,502.32,transfer,Turkey,Australia,High,Yes
+TXN000475,CUST1034,2025-11-05 16:52:00,362.64,deposit,Mexico,Australia,Low,No
+TXN000309,CUST1021,2025-11-05 20:32:00,813.42,withdrawal,South Africa,Germany,Low,No
+TXN000753,CUST1056,2025-11-05 21:00:00,684.02,deposit,Brazil,France,High,No
+TXN000763,CUST1056,2025-11-06 01:44:00,1426.5,withdrawal,Brazil,India,High,No
+TXN000678,CUST1051,2025-11-06 10:16:00,5950.42,withdrawal,Netherlands,United Kingdom,Low,No
+TXN000710,CUST1053,2025-11-06 10:52:00,552.86,withdrawal,Turkey,Canada,Low,No
+TXN000313,CUST1021,2025-11-06 12:55:00,344.5,withdrawal,South Africa,Australia,Low,No
+TXN000095,CUST1006,2025-11-06 18:24:00,245.95,withdrawal,France,Japan,Medium,No
+TXN000760,CUST1056,2025-11-06 18:32:00,2379.35,transfer,Brazil,Brazil,High,No
+TXN000100,CUST1006,2025-11-07 12:37:00,1175.97,deposit,France,United States,Medium,No
+TXN000205,CUST1014,2025-11-07 19:56:00,4099.14,transfer,United States,Japan,Low,No
+TXN000064,CUST1005,2025-11-07 21:12:00,2820.03,deposit,Mexico,Canada,Low,No
+TXN000336,CUST1023,2025-11-07 23:11:00,3450.14,transfer,Netherlands,Australia,Low,No
+TXN000066,CUST1005,2025-11-08 03:56:00,409.6,transfer,Mexico,Germany,Low,No
+TXN000636,CUST1048,2025-11-08 12:54:00,458.26,deposit,Australia,Sweden,Low,No
+TXN000120,CUST1007,2025-11-08 15:54:00,1209.85,deposit,Germany,India,Low,No
+TXN000491,CUST1036,2025-11-08 20:17:00,1434.63,withdrawal,Brazil,Netherlands,Low,No
+TXN000784,CUST1058,2025-11-08 21:56:00,1859.42,withdrawal,Germany,Germany,Medium,No
+TXN000656,CUST1050,2025-11-08 22:44:00,1134.54,transfer,Singapore,Singapore,Low,No
+TXN000433,CUST1029,2025-11-09 09:26:00,1644.39,transfer,Canada,Turkey,Low,No
+TXN000002,CUST1000,2025-11-09 10:25:00,685.04,transfer,Mexico,Turkey,Low,No
+TXN000554,CUST1040,2025-11-09 14:16:00,821.89,withdrawal,Sweden,UAE,Medium,No
+TXN000442,CUST1030,2025-11-09 14:38:00,4635.3,deposit,France,United States,Low,No
+TXN000303,CUST1021,2025-11-10 09:58:00,7054.23,transfer,South Africa,Germany,Low,No
+TXN000612,CUST1046,2025-11-10 17:51:00,362.17,deposit,Sweden,Australia,Medium,No
+TXN000736,CUST1055,2025-11-10 18:45:00,3839.1,withdrawal,Germany,France,Low,No
+TXN000181,CUST1012,2025-11-10 19:04:00,105.37,withdrawal,Turkey,Mexico,Low,Yes
+TXN000356,CUST1024,2025-11-11 00:05:00,178.0,transfer,Germany,Cayman Islands,Low,No
+TXN000595,CUST1044,2025-11-11 01:50:00,338.98,transfer,Australia,Canada,Medium,No
+TXN000456,CUST1032,2025-11-11 02:12:00,1646.15,transfer,Netherlands,Singapore,Low,No
+TXN000154,CUST1009,2025-11-11 05:30:00,613.34,withdrawal,Canada,Netherlands,Low,Yes
+TXN000113,CUST1007,2025-11-11 11:34:00,3445.42,deposit,Germany,Japan,Low,No
+TXN000257,CUST1017,2025-11-11 13:01:00,1434.99,withdrawal,Brazil,United Kingdom,High,No
+TXN000777,CUST1057,2025-11-12 00:54:00,560.76,deposit,India,Mexico,Low,No
+TXN000133,CUST1008,2025-11-12 01:35:00,501.74,transfer,Netherlands,Turkey,Low,No
+TXN000691,CUST1052,2025-11-12 08:28:00,1452.52,withdrawal,France,France,Medium,No
+TXN000184,CUST1013,2025-11-12 10:50:00,519.44,withdrawal,Netherlands,Panama,Low,No
+TXN000443,CUST1030,2025-11-12 12:28:00,672.03,deposit,France,Turkey,Low,No
+TXN000470,CUST1034,2025-11-13 00:26:00,793.26,deposit,Mexico,Mexico,Low,No
+TXN000322,CUST1022,2025-11-13 20:21:00,7741.41,withdrawal,Singapore,Brazil,Low,No
+TXN000799,CUST1059,2025-11-14 07:54:00,820.99,transfer,Netherlands,Sweden,Medium,No
+TXN000743,CUST1055,2025-11-14 20:37:00,2935.34,deposit,Germany,Singapore,Low,No
+TXN000350,CUST1024,2025-11-15 03:33:00,2291.59,deposit,Germany,Turkey,Low,No
+TXN000654,CUST1049,2025-11-15 07:36:00,3880.75,withdrawal,United Kingdom,Australia,Low,No
+TXN000016,CUST1001,2025-11-15 07:56:00,1002.91,deposit,Sweden,United Kingdom,Medium,Yes
+TXN000452,CUST1032,2025-11-15 17:26:00,1454.97,transfer,Netherlands,Sweden,Low,No
+TXN000360,CUST1024,2025-11-16 05:28:00,2190.46,deposit,Germany,Netherlands,Low,No
+TXN000236,CUST1016,2025-11-16 18:35:00,623.13,withdrawal,South Africa,United Kingdom,Low,No
+TXN000389,CUST1025,2025-11-16 22:08:00,538.68,withdrawal,Turkey,Sweden,High,Yes
+TXN000308,CUST1021,2025-11-17 03:53:00,9012.87,transfer,South Africa,Singapore,Low,No
+TXN000607,CUST1046,2025-11-17 08:45:00,459.03,withdrawal,Sweden,United Kingdom,Medium,No
+TXN000008,CUST1000,2025-11-17 12:24:00,200.65,transfer,Mexico,Netherlands,Low,No
+TXN000432,CUST1029,2025-11-17 17:03:00,1488.17,withdrawal,Canada,United Kingdom,Low,No
+TXN000701,CUST1053,2025-11-18 02:24:00,1551.54,withdrawal,Turkey,Sweden,Low,No
+TXN000245,CUST1017,2025-11-18 04:47:00,1071.89,deposit,Brazil,United States,High,No
+TXN000332,CUST1022,2025-11-18 07:49:00,1702.61,withdrawal,Singapore,Japan,Low,No
+TXN000529,CUST1039,2025-11-18 09:02:00,550.93,deposit,United Kingdom,United Kingdom,Low,No
+TXN000616,CUST1046,2025-11-18 14:55:00,350.98,withdrawal,Sweden,Brazil,Medium,No
+TXN000471,CUST1034,2025-11-18 22:09:00,338.82,withdrawal,Mexico,Belarus,Low,No
+TXN000594,CUST1044,2025-11-19 00:37:00,1387.16,deposit,Australia,Cayman Islands,Medium,No
+TXN000024,CUST1002,2025-11-19 16:15:00,4321.63,deposit,Germany,India,Low,No
+TXN000201,CUST1014,2025-11-20 04:48:00,539.21,transfer,United States,Australia,Low,No
+TXN000671,CUST1050,2025-11-20 07:22:00,1388.34,transfer,Singapore,Germany,Low,No
+TXN000614,CUST1046,2025-11-20 18:23:00,340.0,deposit,Sweden,Mexico,Medium,No
+TXN000352,CUST1024,2025-11-21 08:12:00,580.21,withdrawal,Germany,Sweden,Low,No
+TXN000227,CUST1016,2025-11-21 10:38:00,919.23,withdrawal,South Africa,Turkey,Low,No
+TXN000454,CUST1032,2025-11-21 14:54:00,185.99,transfer,Netherlands,Sweden,Low,No
+TXN000104,CUST1006,2025-11-21 15:01:00,4022.51,withdrawal,France,United States,Medium,No
+TXN000688,CUST1051,2025-11-21 15:54:00,364.17,withdrawal,Netherlands,India,Low,No
+TXN000489,CUST1036,2025-11-21 16:47:00,2619.97,deposit,Brazil,United States,Low,No
+TXN000598,CUST1044,2025-11-21 16:58:00,3770.59,transfer,Australia,Turkey,Medium,No
+TXN000151,CUST1009,2025-11-21 19:02:00,13996.85,transfer,Canada,Japan,Low,Yes
+TXN000248,CUST1017,2025-11-22 01:09:00,775.58,deposit,Brazil,South Africa,High,No
+TXN000276,CUST1019,2025-11-22 16:41:00,10419.19,transfer,Australia,Turkey,Low,No
+TXN000325,CUST1022,2025-11-22 23:27:00,1025.92,transfer,Singapore,Myanmar,Low,No
+TXN000647,CUST1049,2025-11-23 08:24:00,1008.08,transfer,United Kingdom,Turkey,Low,No
+TXN000686,CUST1051,2025-11-23 09:52:00,782.0,withdrawal,Netherlands,Singapore,Low,No
+TXN000617,CUST1046,2025-11-23 17:29:00,25818.81,withdrawal,Sweden,Syria,Medium,No
+TXN000672,CUST1051,2025-11-23 22:42:00,184.44,withdrawal,Netherlands,Japan,Low,No
+TXN000580,CUST1043,2025-11-23 23:51:00,4121.46,withdrawal,Singapore,Brazil,Medium,No
+TXN000496,CUST1037,2025-11-24 00:19:00,593.8,deposit,UAE,Canada,Medium,No
+TXN000033,CUST1003,2025-11-24 07:10:00,1235.93,deposit,India,Netherlands,Low,No
+TXN000779,CUST1058,2025-11-24 11:52:00,1013.43,withdrawal,Germany,UAE,Medium,No
+TXN000499,CUST1037,2025-11-24 19:38:00,1172.47,deposit,UAE,Australia,Medium,No
+TXN000574,CUST1042,2025-11-24 20:23:00,90.17,transfer,Canada,Brazil,Low,No
+TXN000027,CUST1002,2025-11-25 03:42:00,368.24,withdrawal,Germany,Australia,Low,No
+TXN000560,CUST1041,2025-11-25 04:48:00,2296.46,withdrawal,United States,United States,Low,No
+TXN000637,CUST1048,2025-11-25 14:06:00,814.83,deposit,Australia,Germany,Low,No
+TXN000626,CUST1047,2025-11-25 16:08:00,471.63,deposit,Netherlands,Australia,Medium,No
+TXN000196,CUST1013,2025-11-25 20:41:00,559.91,deposit,Netherlands,Russia,Low,No
+TXN000801,CUST1059,2025-11-25 21:14:00,244.24,transfer,Netherlands,Panama,Medium,No
+TXN000235,CUST1016,2025-11-25 23:47:00,596.85,transfer,South Africa,Germany,Low,No
+TXN000585,CUST1043,2025-11-26 04:48:00,1586.62,withdrawal,Singapore,Mexico,Medium,No
+TXN000653,CUST1049,2025-11-26 07:42:00,299.69,transfer,United Kingdom,South Africa,Low,No
+TXN000774,CUST1057,2025-11-26 08:41:00,473.36,withdrawal,India,Brazil,Low,No
+TXN000682,CUST1051,2025-11-26 10:13:00,6273.32,transfer,Netherlands,Australia,Low,No
+TXN000211,CUST1014,2025-11-26 15:39:00,755.73,deposit,United States,Canada,Low,No
+TXN000571,CUST1042,2025-11-26 20:50:00,2269.27,deposit,Canada,United States,Low,No
+TXN000213,CUST1014,2025-11-26 21:23:00,938.07,deposit,United States,Japan,Low,No
+TXN000766,CUST1057,2025-11-26 21:33:00,1532.76,transfer,India,South Africa,Low,No
+TXN000230,CUST1016,2025-11-26 22:07:00,1799.96,transfer,South Africa,Sweden,Low,No
+TXN000302,CUST1021,2025-11-26 22:41:00,446.67,deposit,South Africa,Turkey,Low,No
+TXN000265,CUST1018,2025-11-27 04:16:00,436.67,deposit,United Kingdom,South Africa,Low,Yes
+TXN000522,CUST1039,2025-11-28 00:06:00,290.66,transfer,United Kingdom,South Africa,Low,No
+TXN000476,CUST1034,2025-11-28 03:33:00,3113.58,transfer,Mexico,Turkey,Low,No
+TXN000363,CUST1025,2025-11-28 10:15:00,940.58,withdrawal,Turkey,Canada,High,Yes
+TXN000062,CUST1005,2025-11-28 12:55:00,2411.16,deposit,Mexico,Russia,Low,No
+TXN000084,CUST1006,2025-11-28 13:14:00,303.36,transfer,France,Mexico,Medium,No
+TXN000115,CUST1007,2025-11-28 13:23:00,751.2,transfer,Germany,Netherlands,Low,No
+TXN000399,CUST1027,2025-11-28 19:47:00,1235.46,deposit,South Africa,France,Low,No
+TXN000834,CUST1048,2025-11-29 00:00:00,41520.95,deposit,Australia,Netherlands,Low,No
+TXN000425,CUST1029,2025-11-29 01:53:00,2191.82,deposit,Canada,Sweden,Low,No
+TXN000835,CUST1048,2025-11-29 08:00:00,39989.97,transfer,Australia,Turkey,Low,No
+TXN000662,CUST1050,2025-11-29 16:55:00,651.06,withdrawal,Singapore,United Kingdom,Low,No
+TXN000050,CUST1004,2025-11-30 03:47:00,248.55,withdrawal,UAE,Canada,Low,No
+TXN000109,CUST1007,2025-11-30 05:19:00,2034.61,withdrawal,Germany,UAE,Low,No
+TXN000610,CUST1046,2025-11-30 07:47:00,526.46,deposit,Sweden,United States,Medium,No
+TXN000259,CUST1017,2025-11-30 12:01:00,1233.01,transfer,Brazil,Germany,High,No
+TXN000427,CUST1029,2025-11-30 21:13:00,1711.93,deposit,Canada,Netherlands,Low,No
+TXN000606,CUST1045,2025-12-01 00:21:00,1131.51,transfer,UAE,Canada,Low,No
+TXN000555,CUST1040,2025-12-01 07:13:00,699.39,transfer,Sweden,Singapore,Medium,No
+TXN000337,CUST1023,2025-12-01 08:49:00,336.01,deposit,Netherlands,India,Low,No
+TXN000698,CUST1052,2025-12-01 14:11:00,285.07,deposit,France,Germany,Medium,No
+TXN000420,CUST1028,2025-12-01 20:58:00,2989.41,transfer,Germany,Japan,Low,No
+TXN000307,CUST1021,2025-12-02 01:15:00,13002.51,withdrawal,South Africa,Singapore,Low,No
+TXN000642,CUST1049,2025-12-02 01:29:00,2281.76,transfer,United Kingdom,British Virgin Islands,Low,No
+TXN000339,CUST1023,2025-12-02 04:54:00,580.38,transfer,Netherlands,Myanmar,Low,No
+TXN000203,CUST1014,2025-12-02 14:23:00,860.38,transfer,United States,Canada,Low,No
+TXN000764,CUST1057,2025-12-02 17:16:00,7280.42,deposit,India,Germany,Low,No
+TXN000395,CUST1026,2025-12-02 18:43:00,369.05,withdrawal,India,Australia,High,Yes
+TXN000074,CUST1005,2025-12-03 06:26:00,412.0,transfer,Mexico,Australia,Low,No
+TXN000107,CUST1006,2025-12-03 15:42:00,355.89,withdrawal,France,Turkey,Medium,No
+TXN000353,CUST1024,2025-12-03 20:19:00,549.51,transfer,Germany,United Kingdom,Low,No
+TXN000220,CUST1015,2025-12-04 00:22:00,2835.56,transfer,Germany,France,Low,No
+TXN000497,CUST1037,2025-12-04 02:11:00,334.45,transfer,UAE,Sweden,Medium,No
+TXN000290,CUST1020,2025-12-04 19:24:00,1103.56,transfer,Netherlands,Turkey,Low,No
+TXN000054,CUST1004,2025-12-04 20:16:00,1481.18,transfer,UAE,India,Low,No
+TXN000546,CUST1040,2025-12-05 06:52:00,3370.49,transfer,Sweden,Sweden,Medium,No
+TXN000453,CUST1032,2025-12-05 12:15:00,2765.67,transfer,Netherlands,Brazil,Low,No
+TXN000086,CUST1006,2025-12-05 14:42:00,838.69,transfer,France,Sweden,Medium,No
+TXN000716,CUST1054,2025-12-05 16:56:00,7023.42,deposit,United Kingdom,Germany,Low,No
+TXN000630,CUST1047,2025-12-05 18:06:00,9652.17,withdrawal,Netherlands,Turkey,Medium,No
+TXN000557,CUST1040,2025-12-06 06:52:00,1868.92,transfer,Sweden,UAE,Medium,No
+TXN000378,CUST1025,2025-12-06 10:59:00,2093.71,withdrawal,Turkey,Germany,High,Yes
+TXN000767,CUST1057,2025-12-06 13:53:00,2274.41,transfer,India,Sweden,Low,No
+TXN000444,CUST1031,2025-12-06 16:18:00,327.11,transfer,Japan,Mexico,Medium,No
+TXN000006,CUST1000,2025-12-06 16:31:00,1103.38,deposit,Mexico,Iran,Low,No
+TXN000148,CUST1009,2025-12-07 02:03:00,1782.87,transfer,Canada,Brazil,Low,Yes
+TXN000527,CUST1039,2025-12-07 11:19:00,1390.89,transfer,United Kingdom,Turkey,Low,No
+TXN000657,CUST1050,2025-12-07 18:12:00,1136.5,transfer,Singapore,Netherlands,Low,No
+TXN000563,CUST1041,2025-12-07 18:40:00,1621.91,withdrawal,United States,India,Low,No
+TXN000331,CUST1022,2025-12-07 19:43:00,2449.42,deposit,Singapore,United States,Low,No
+TXN000464,CUST1033,2025-12-08 00:16:00,392.56,transfer,Brazil,Singapore,Low,No
+TXN000396,CUST1026,2025-12-08 09:02:00,548.88,deposit,India,Mexico,High,Yes
+TXN000299,CUST1020,2025-12-08 13:05:00,284.41,withdrawal,Netherlands,France,Low,No
+TXN000057,CUST1004,2025-12-08 13:08:00,1449.11,deposit,UAE,Panama,Low,No
+TXN000218,CUST1015,2025-12-08 19:00:00,255.44,deposit,Germany,Turkey,Low,No
+TXN000620,CUST1046,2025-12-09 00:59:00,391.49,transfer,Sweden,France,Medium,No
+TXN000275,CUST1019,2025-12-09 01:28:00,1652.6,transfer,Australia,Brazil,Low,No
+TXN000645,CUST1049,2025-12-09 01:39:00,2983.07,transfer,United Kingdom,France,Low,No
+TXN000704,CUST1053,2025-12-09 04:36:00,579.87,deposit,Turkey,United Kingdom,Low,No
+TXN000092,CUST1006,2025-12-09 07:24:00,641.74,deposit,France,France,Medium,No
+TXN000450,CUST1032,2025-12-09 09:24:00,2966.94,withdrawal,Netherlands,South Africa,Low,No
+TXN000584,CUST1043,2025-12-09 13:39:00,1024.2,deposit,Singapore,France,Medium,No
+TXN000733,CUST1055,2025-12-09 16:48:00,22749.97,transfer,Germany,UAE,Low,No
+TXN000056,CUST1004,2025-12-09 17:02:00,484.91,transfer,UAE,Singapore,Low,No
+TXN000178,CUST1012,2025-12-10 02:30:00,7355.62,withdrawal,Turkey,Canada,Low,Yes
+TXN000116,CUST1007,2025-12-10 13:11:00,2726.47,transfer,Germany,Canada,Low,No
+TXN000007,CUST1000,2025-12-10 20:10:00,827.57,transfer,Mexico,Australia,Low,No
+TXN000239,CUST1016,2025-12-10 21:30:00,202.56,withdrawal,South Africa,UAE,Low,No
+TXN000516,CUST1038,2025-12-10 22:27:00,43.11,withdrawal,United Kingdom,United Kingdom,Medium,No
+TXN000782,CUST1058,2025-12-11 03:26:00,192.94,transfer,Germany,Netherlands,Medium,No
+TXN000609,CUST1046,2025-12-11 08:49:00,442.99,transfer,Sweden,South Africa,Medium,No
+TXN000164,CUST1010,2025-12-11 09:35:00,7776.75,deposit,United Kingdom,British Virgin Islands,Low,No
+TXN000572,CUST1042,2025-12-11 14:29:00,235.92,deposit,Canada,British Virgin Islands,Low,No
+TXN000633,CUST1048,2025-12-11 21:19:00,3522.99,deposit,Australia,Singapore,Low,No
+TXN000342,CUST1023,2025-12-11 22:45:00,316.62,withdrawal,Netherlands,Germany,Low,No
+TXN000157,CUST1010,2025-12-12 10:26:00,2778.21,transfer,United Kingdom,Canada,Low,No
+TXN000099,CUST1006,2025-12-13 14:58:00,1318.79,transfer,France,South Africa,Medium,No
+TXN000803,CUST1059,2025-12-13 15:08:00,993.68,deposit,Netherlands,Australia,Medium,No
+TXN000544,CUST1040,2025-12-13 15:18:00,289.26,withdrawal,Sweden,Brazil,Medium,No
+TXN000679,CUST1051,2025-12-14 12:10:00,17303.74,deposit,Netherlands,Sweden,Low,No
+TXN000655,CUST1049,2025-12-15 05:15:00,1045.8,transfer,United Kingdom,Japan,Low,No
+TXN000143,CUST1009,2025-12-15 17:04:00,259.73,withdrawal,Canada,India,Low,Yes
+TXN000075,CUST1005,2025-12-15 19:36:00,999.72,deposit,Mexico,South Africa,Low,No
+TXN000317,CUST1021,2025-12-15 21:29:00,265.1,transfer,South Africa,Netherlands,Low,No
+TXN000615,CUST1046,2025-12-16 07:51:00,3883.03,withdrawal,Sweden,United States,Medium,No
+TXN000132,CUST1008,2025-12-16 09:00:00,1158.27,withdrawal,Netherlands,Germany,Low,No
+TXN000060,CUST1005,2025-12-16 13:01:00,1936.43,withdrawal,Mexico,Brazil,Low,No
+TXN000012,CUST1001,2025-12-16 16:58:00,1780.88,withdrawal,Sweden,Mexico,Medium,Yes
+TXN000318,CUST1021,2025-12-17 04:04:00,94.91,deposit,South Africa,Netherlands,Low,No
+TXN000186,CUST1013,2025-12-17 05:11:00,606.92,transfer,Netherlands,British Virgin Islands,Low,No
+TXN000287,CUST1020,2025-12-17 06:21:00,4843.44,deposit,Netherlands,Netherlands,Low,No
+TXN000243,CUST1016,2025-12-17 08:44:00,6440.93,withdrawal,South Africa,Japan,Low,No
+TXN000155,CUST1009,2025-12-17 18:27:00,5015.52,deposit,Canada,Netherlands,Low,Yes
+TXN000669,CUST1050,2025-12-17 19:20:00,646.98,deposit,Singapore,Singapore,Low,No
+TXN000690,CUST1052,2025-12-18 11:56:00,1051.93,withdrawal,France,Germany,Medium,No
+TXN000543,CUST1040,2025-12-18 15:40:00,431.22,transfer,Sweden,Germany,Medium,No
+TXN000324,CUST1022,2025-12-18 15:44:00,142.02,withdrawal,Singapore,Sweden,Low,No
+TXN000311,CUST1021,2025-12-18 21:42:00,2379.04,deposit,South Africa,Panama,Low,No
+TXN000407,CUST1027,2025-12-18 23:55:00,155.55,deposit,South Africa,United States,Low,No
+TXN000455,CUST1032,2025-12-19 01:17:00,4326.46,transfer,Netherlands,Singapore,Low,No
+TXN000758,CUST1056,2025-12-19 05:58:00,214.47,deposit,Brazil,Australia,High,No
+TXN000440,CUST1030,2025-12-19 23:48:00,3119.26,withdrawal,France,Mexico,Low,No
+TXN000699,CUST1053,2025-12-20 04:02:00,1339.09,deposit,Turkey,Australia,Low,No
+TXN000030,CUST1002,2025-12-20 06:34:00,2217.71,deposit,Germany,Australia,Low,No
+TXN000111,CUST1007,2025-12-21 02:37:00,2175.62,deposit,Germany,France,Low,No
+TXN000639,CUST1048,2025-12-21 12:23:00,2309.55,transfer,Australia,United Kingdom,Low,No
+TXN000147,CUST1009,2025-12-21 13:07:00,9122.92,withdrawal,Canada,Germany,Low,Yes
+TXN000505,CUST1037,2025-12-21 14:06:00,325.54,withdrawal,UAE,UAE,Medium,No
+TXN000769,CUST1057,2025-12-21 19:12:00,641.8,deposit,India,Sweden,Low,No
+TXN000641,CUST1048,2025-12-21 20:28:00,220.87,withdrawal,Australia,United Kingdom,Low,No
+TXN000717,CUST1054,2025-12-22 01:15:00,9462.13,withdrawal,United Kingdom,Iran,Low,No
+TXN000687,CUST1051,2025-12-22 03:01:00,218.47,withdrawal,Netherlands,Mexico,Low,No
+TXN000746,CUST1056,2025-12-22 10:26:00,5759.41,deposit,Brazil,Netherlands,High,No
+TXN000063,CUST1005,2025-12-22 14:22:00,340.49,deposit,Mexico,Turkey,Low,No
+TXN000398,CUST1027,2025-12-22 17:17:00,339.32,deposit,South Africa,Canada,Low,No
+TXN000162,CUST1010,2025-12-23 08:35:00,809.91,withdrawal,United Kingdom,Brazil,Low,No
+TXN000724,CUST1055,2025-12-23 08:41:00,420.75,transfer,Germany,United States,Low,No
+TXN000463,CUST1033,2025-12-23 11:20:00,2970.25,deposit,Brazil,Singapore,Low,No
+TXN000094,CUST1006,2025-12-23 13:24:00,1417.87,transfer,France,Singapore,Medium,No
+TXN000388,CUST1025,2025-12-23 13:32:00,611.22,transfer,Turkey,Netherlands,High,Yes
+TXN000623,CUST1047,2025-12-23 16:15:00,23673.26,deposit,Netherlands,United States,Medium,No
+TXN000798,CUST1059,2025-12-23 20:42:00,1468.52,withdrawal,Netherlands,Japan,Medium,No
+TXN000486,CUST1036,2025-12-24 18:09:00,20638.27,deposit,Brazil,Australia,Low,No
+TXN000357,CUST1024,2025-12-24 18:26:00,5654.74,withdrawal,Germany,United States,Low,No
+TXN000577,CUST1042,2025-12-25 15:04:00,976.47,transfer,Canada,Turkey,Low,No
+TXN000046,CUST1004,2025-12-25 16:16:00,159.34,deposit,UAE,Brazil,Low,No
+TXN000634,CUST1048,2025-12-26 10:09:00,2312.7,withdrawal,Australia,Syria,Low,No
+TXN000231,CUST1016,2025-12-26 13:28:00,557.54,withdrawal,South Africa,Australia,Low,No
+TXN000431,CUST1029,2025-12-26 18:04:00,4453.02,transfer,Canada,Panama,Low,No
+TXN000421,CUST1028,2025-12-27 07:08:00,282.69,transfer,Germany,Netherlands,Low,No
+TXN000097,CUST1006,2025-12-27 15:14:00,1741.29,deposit,France,India,Medium,No
+TXN000206,CUST1014,2025-12-27 20:04:00,2952.77,transfer,United States,Netherlands,Low,No
+TXN000195,CUST1013,2025-12-27 20:12:00,405.53,transfer,Netherlands,Germany,Low,No
+TXN000737,CUST1055,2025-12-27 21:34:00,2485.6,transfer,Germany,Netherlands,Low,No
+TXN000165,CUST1011,2025-12-28 03:29:00,646.74,withdrawal,Japan,Germany,Low,No
+TXN000288,CUST1020,2025-12-28 04:09:00,161.85,transfer,Netherlands,North Korea,Low,No
+TXN000105,CUST1006,2025-12-28 20:04:00,3883.77,deposit,France,United States,Medium,No
+TXN000483,CUST1035,2025-12-29 06:57:00,2404.84,withdrawal,Germany,Singapore,Medium,No
+TXN000759,CUST1056,2025-12-29 07:46:00,2685.18,transfer,Brazil,France,High,No
+TXN000492,CUST1036,2025-12-29 11:35:00,424.72,deposit,Brazil,Australia,Low,No
+TXN000384,CUST1025,2025-12-29 23:03:00,10843.27,transfer,Turkey,Germany,High,Yes
+TXN000182,CUST1012,2025-12-29 23:05:00,914.02,transfer,Turkey,United Kingdom,Low,Yes
+TXN000146,CUST1009,2025-12-30 08:50:00,500.7,transfer,Canada,Singapore,Low,Yes
+TXN000418,CUST1028,2025-12-31 01:42:00,3668.55,deposit,Germany,Brazil,Low,No
+TXN000301,CUST1021,2025-12-31 12:05:00,1633.98,withdrawal,South Africa,United States,Low,No
+TXN000416,CUST1028,2025-12-31 14:48:00,390.53,withdrawal,Germany,Brazil,Low,No
+TXN000451,CUST1032,2026-01-01 07:19:00,77.22,withdrawal,Netherlands,Germany,Low,No
+TXN000792,CUST1059,2026-01-01 10:17:00,973.59,transfer,Netherlands,Syria,Medium,No
+TXN000460,CUST1033,2026-01-01 17:20:00,1477.14,withdrawal,Brazil,Australia,Low,No
+TXN000123,CUST1008,2026-01-01 23:26:00,158.34,transfer,Netherlands,France,Low,No
+TXN000315,CUST1021,2026-01-01 23:42:00,3905.38,transfer,South Africa,Singapore,Low,No
+TXN000611,CUST1046,2026-01-02 01:30:00,202.76,deposit,Sweden,Germany,Medium,No
+TXN000601,CUST1044,2026-01-02 02:59:00,3566.1,transfer,Australia,Netherlands,Medium,No
+TXN000047,CUST1004,2026-01-02 11:18:00,1368.62,transfer,UAE,South Africa,Low,No
+TXN000261,CUST1018,2026-01-02 13:37:00,1993.4,withdrawal,United Kingdom,United Kingdom,Low,Yes
+TXN000167,CUST1011,2026-01-02 14:35:00,6182.81,transfer,Japan,Turkey,Low,No
+TXN000119,CUST1007,2026-01-02 14:36:00,612.51,withdrawal,Germany,Australia,Low,No
+TXN000081,CUST1005,2026-01-02 15:39:00,798.24,withdrawal,Mexico,United Kingdom,Low,No
+TXN000531,CUST1039,2026-01-02 16:11:00,1054.37,transfer,United Kingdom,Japan,Low,No
+TXN000359,CUST1024,2026-01-02 21:25:00,813.35,transfer,Germany,UAE,Low,No
+TXN000364,CUST1025,2026-01-03 04:06:00,348.4,transfer,Turkey,British Virgin Islands,High,Yes
+TXN000106,CUST1006,2026-01-03 06:53:00,209.93,deposit,France,Myanmar,Medium,No
+TXN000494,CUST1037,2026-01-03 22:04:00,5511.01,withdrawal,UAE,Myanmar,Medium,No
+TXN000152,CUST1009,2026-01-04 00:05:00,3785.59,transfer,Canada,Mexico,Low,Yes
+TXN000321,CUST1022,2026-01-04 01:48:00,1198.61,withdrawal,Singapore,Canada,Low,No
+TXN000850,CUST1055,2026-01-04 04:00:00,23786.68,transfer,Germany,Turkey,Low,No
+TXN000728,CUST1055,2026-01-04 06:29:00,9447.16,transfer,Germany,South Africa,Low,No
+TXN000128,CUST1008,2026-01-04 07:07:00,464.81,deposit,Netherlands,Japan,Low,No
+TXN000504,CUST1037,2026-01-04 07:46:00,657.04,transfer,UAE,Singapore,Medium,No
+TXN000847,CUST1055,2026-01-04 08:00:00,17462.18,deposit,Germany,Mexico,Low,No
+TXN000849,CUST1055,2026-01-04 14:00:00,20064.72,deposit,Germany,Turkey,Low,No
+TXN000846,CUST1055,2026-01-04 16:00:00,10029.01,deposit,Germany,Netherlands,Low,No
+TXN000009,CUST1000,2026-01-04 17:55:00,661.97,transfer,Mexico,United Kingdom,Low,No
+TXN000848,CUST1055,2026-01-04 18:00:00,22382.24,deposit,Germany,Canada,Low,No
+TXN000851,CUST1055,2026-01-04 20:00:00,18465.35,transfer,Germany,France,Low,No
+TXN000314,CUST1021,2026-01-04 23:01:00,2498.04,withdrawal,South Africa,United Kingdom,Low,No
+TXN000674,CUST1051,2026-01-05 03:46:00,3189.3,withdrawal,Netherlands,British Virgin Islands,Low,No
+TXN000305,CUST1021,2026-01-05 06:53:00,4514.98,transfer,South Africa,Mexico,Low,No
+TXN000824,CUST1035,2026-01-05 09:00:00,9760.01,deposit,Germany,Germany,Medium,No
+TXN000254,CUST1017,2026-01-05 09:20:00,1775.88,transfer,Brazil,India,High,No
+TXN000804,CUST1059,2026-01-05 19:12:00,4191.25,deposit,Netherlands,India,Medium,No
+TXN000089,CUST1006,2026-01-06 07:53:00,1004.86,withdrawal,France,Sweden,Medium,No
+TXN000102,CUST1006,2026-01-06 12:20:00,1684.7,withdrawal,France,Brazil,Medium,No
+TXN000825,CUST1035,2026-01-06 16:00:00,9479.89,deposit,Germany,Germany,Medium,No
+TXN000786,CUST1058,2026-01-06 20:20:00,321.99,transfer,Germany,Belarus,Medium,No
+TXN000732,CUST1055,2026-01-06 20:45:00,4564.54,deposit,Germany,Canada,Low,No
+TXN000067,CUST1005,2026-01-07 01:06:00,3484.4,transfer,Mexico,Japan,Low,No
+TXN000004,CUST1000,2026-01-07 04:15:00,1564.54,withdrawal,Mexico,Sweden,Low,No
+TXN000052,CUST1004,2026-01-07 16:31:00,2051.51,deposit,UAE,UAE,Low,No
+TXN000826,CUST1035,2026-01-07 17:00:00,9941.73,deposit,Germany,Germany,Medium,No
+TXN000537,CUST1039,2026-01-07 21:55:00,45.55,transfer,United Kingdom,Japan,Low,No
+TXN000502,CUST1037,2026-01-08 09:17:00,6873.72,deposit,UAE,United Kingdom,Medium,No
+TXN000827,CUST1035,2026-01-08 14:00:00,9673.57,deposit,Germany,Germany,Medium,No
+TXN000484,CUST1035,2026-01-09 01:59:00,1025.87,transfer,Germany,Cayman Islands,Medium,No
+TXN000091,CUST1006,2026-01-09 10:20:00,178.07,deposit,France,United Kingdom,Medium,No
+TXN000828,CUST1035,2026-01-09 16:00:00,9285.64,deposit,Germany,Germany,Medium,No
+TXN000447,CUST1032,2026-01-10 01:35:00,8198.65,transfer,Netherlands,Germany,Low,No
+TXN000749,CUST1056,2026-01-10 06:48:00,1307.74,deposit,Brazil,Singapore,High,No
+TXN000702,CUST1053,2026-01-10 16:29:00,20876.1,transfer,Turkey,United States,Low,No
+TXN000122,CUST1007,2026-01-10 17:00:00,116.66,deposit,Germany,France,Low,No
+TXN000130,CUST1008,2026-01-10 23:37:00,456.49,transfer,Netherlands,Sweden,Low,No
+TXN000624,CUST1047,2026-01-11 02:02:00,977.24,withdrawal,Netherlands,Sweden,Medium,No
+TXN000065,CUST1005,2026-01-11 11:41:00,4404.2,withdrawal,Mexico,Sweden,Low,No
+TXN000031,CUST1002,2026-01-11 14:15:00,15192.34,withdrawal,Germany,United Kingdom,Low,No
+TXN000535,CUST1039,2026-01-11 22:51:00,807.57,deposit,United Kingdom,Singapore,Low,No
+TXN000298,CUST1020,2026-01-12 02:48:00,2575.86,transfer,Netherlands,India,Low,No
+TXN000131,CUST1008,2026-01-12 03:53:00,1421.9,withdrawal,Netherlands,Turkey,Low,No
+TXN000684,CUST1051,2026-01-12 09:15:00,585.56,transfer,Netherlands,British Virgin Islands,Low,No
+TXN000369,CUST1025,2026-01-12 15:38:00,504.77,withdrawal,Turkey,Netherlands,High,Yes
+TXN000170,CUST1012,2026-01-12 23:19:00,337.71,transfer,Turkey,Singapore,Low,Yes
+TXN000189,CUST1013,2026-01-13 21:34:00,1683.14,withdrawal,Netherlands,India,Low,No
+TXN000549,CUST1040,2026-01-14 01:17:00,282.91,deposit,Sweden,Brazil,Medium,No
+TXN000628,CUST1047,2026-01-14 08:54:00,9181.64,transfer,Netherlands,India,Medium,No
+TXN000500,CUST1037,2026-01-14 13:24:00,4076.65,deposit,UAE,Sweden,Medium,No
+TXN000756,CUST1056,2026-01-14 14:46:00,1379.28,withdrawal,Brazil,Sweden,High,No
+TXN000166,CUST1011,2026-01-14 16:45:00,1282.91,withdrawal,Japan,India,Low,No
+TXN000802,CUST1059,2026-01-14 17:33:00,6201.32,deposit,Netherlands,United Kingdom,Medium,No
+TXN000514,CUST1038,2026-01-14 22:04:00,816.57,transfer,United Kingdom,Australia,Medium,No
+TXN000739,CUST1055,2026-01-15 03:30:00,2209.92,transfer,Germany,Brazil,Low,No
+TXN000319,CUST1021,2026-01-15 06:02:00,793.7,withdrawal,South Africa,United States,Low,No
+TXN000125,CUST1008,2026-01-15 07:25:00,4051.09,transfer,Netherlands,Canada,Low,No
+TXN000326,CUST1022,2026-01-15 10:06:00,1738.67,withdrawal,Singapore,Cayman Islands,Low,No
+TXN000526,CUST1039,2026-01-15 13:58:00,1065.34,transfer,United Kingdom,United Kingdom,Low,No
+TXN000646,CUST1049,2026-01-15 15:26:00,1902.68,deposit,United Kingdom,Netherlands,Low,No
+TXN000581,CUST1043,2026-01-16 04:24:00,1257.74,transfer,Singapore,Germany,Medium,No
+TXN000487,CUST1036,2026-01-16 05:36:00,1280.58,transfer,Brazil,India,Low,No
+TXN000393,CUST1026,2026-01-16 09:45:00,1032.48,withdrawal,India,Mexico,High,Yes
+TXN000508,CUST1038,2026-01-16 10:38:00,233.24,withdrawal,United Kingdom,France,Medium,No
+TXN000438,CUST1030,2026-01-16 14:43:00,1552.67,transfer,France,Australia,Low,No
+TXN000408,CUST1027,2026-01-16 18:38:00,1161.77,withdrawal,South Africa,Brazil,Low,No
+TXN000712,CUST1053,2026-01-16 23:28:00,1930.82,withdrawal,Turkey,Japan,Low,No
+TXN000836,CUST1050,2026-01-17 00:00:00,64544.76,deposit,Singapore,Sweden,Low,No
+TXN000138,CUST1008,2026-01-17 02:15:00,495.64,transfer,Netherlands,India,Low,No
+TXN000446,CUST1032,2026-01-17 04:42:00,1121.14,withdrawal,Netherlands,Australia,Low,No
+TXN000191,CUST1013,2026-01-17 06:24:00,3227.68,deposit,Netherlands,United Kingdom,Low,No
+TXN000589,CUST1044,2026-01-17 06:33:00,879.38,transfer,Australia,France,Medium,No
+TXN000076,CUST1005,2026-01-17 09:13:00,1651.41,transfer,Mexico,Singapore,Low,No
+TXN000208,CUST1014,2026-01-17 15:07:00,5253.1,deposit,United States,Belarus,Low,No
+TXN000048,CUST1004,2026-01-17 19:51:00,1497.96,transfer,UAE,United States,Low,No
+TXN000207,CUST1014,2026-01-17 20:26:00,2910.88,deposit,United States,UAE,Low,No
+TXN000837,CUST1050,2026-01-18 02:00:00,60454.67,transfer,Singapore,India,Low,No
+TXN000541,CUST1040,2026-01-18 03:11:00,702.24,transfer,Sweden,Germany,Medium,No
+TXN000430,CUST1029,2026-01-18 23:01:00,909.77,transfer,Canada,United States,Low,No
+TXN000667,CUST1050,2026-01-18 23:44:00,374.83,transfer,Singapore,Turkey,Low,No
+TXN000382,CUST1025,2026-01-18 23:55:00,208.65,transfer,Turkey,United States,High,Yes
+TXN000658,CUST1050,2026-01-19 05:31:00,3381.05,deposit,Singapore,Iran,Low,No
+TXN000080,CUST1005,2026-01-19 07:51:00,6274.45,deposit,Mexico,UAE,Low,No
+TXN000020,CUST1001,2026-01-19 12:42:00,21076.01,transfer,Sweden,Netherlands,Medium,Yes
+TXN000320,CUST1022,2026-01-19 16:25:00,6653.04,withdrawal,Singapore,Sweden,Low,No
+TXN000262,CUST1018,2026-01-19 23:21:00,6256.48,deposit,United Kingdom,Turkey,Low,Yes
+TXN000795,CUST1059,2026-01-20 03:31:00,175.8,deposit,Netherlands,United States,Medium,No
+TXN000509,CUST1038,2026-01-20 05:25:00,231.81,transfer,United Kingdom,Canada,Medium,No
+TXN000003,CUST1000,2026-01-20 06:41:00,189.39,deposit,Mexico,Netherlands,Low,No
+TXN000366,CUST1025,2026-01-20 06:48:00,1399.9,withdrawal,Turkey,South Africa,High,Yes
+TXN000068,CUST1005,2026-01-20 13:38:00,1799.63,withdrawal,Mexico,United Kingdom,Low,No
+TXN000233,CUST1016,2026-01-20 21:16:00,1469.13,transfer,South Africa,Germany,Low,No
+TXN000747,CUST1056,2026-01-20 22:11:00,2388.57,withdrawal,Brazil,Netherlands,High,No
+TXN000087,CUST1006,2026-01-21 14:39:00,2583.24,withdrawal,France,Sweden,Medium,No
+TXN000394,CUST1026,2026-01-21 15:22:00,823.25,withdrawal,India,Canada,High,Yes
+TXN000445,CUST1031,2026-01-21 18:38:00,116.17,deposit,Japan,Japan,Medium,No
+TXN000651,CUST1049,2026-01-21 19:14:00,1519.13,deposit,United Kingdom,Cayman Islands,Low,No
+TXN000174,CUST1012,2026-01-21 23:30:00,1192.45,withdrawal,Turkey,Australia,Low,Yes
+TXN000221,CUST1015,2026-01-22 00:11:00,2319.12,transfer,Germany,Turkey,Low,No
+TXN000661,CUST1050,2026-01-22 01:01:00,629.72,deposit,Singapore,Mexico,Low,No
+TXN000159,CUST1010,2026-01-22 03:49:00,1021.03,deposit,United Kingdom,Sweden,Low,No
+TXN000664,CUST1050,2026-01-22 04:10:00,1431.62,transfer,Singapore,Australia,Low,No
+TXN000613,CUST1046,2026-01-22 07:26:00,216.58,withdrawal,Sweden,Japan,Medium,No
+TXN000562,CUST1041,2026-01-22 07:48:00,756.38,withdrawal,United States,Australia,Low,No
+TXN000118,CUST1007,2026-01-22 07:53:00,825.36,withdrawal,Germany,Canada,Low,No
+TXN000569,CUST1042,2026-01-22 09:21:00,202.32,transfer,Canada,Germany,Low,No
+TXN000351,CUST1024,2026-01-22 22:14:00,2721.69,withdrawal,Germany,South Africa,Low,No
+TXN000414,CUST1028,2026-01-23 02:25:00,501.6,deposit,Germany,Germany,Low,No
+TXN000629,CUST1047,2026-01-23 10:28:00,516.79,deposit,Netherlands,UAE,Medium,No
+TXN000599,CUST1044,2026-01-23 12:37:00,1933.56,withdrawal,Australia,United Kingdom,Medium,No
+TXN000832,CUST1017,2026-01-24 00:00:00,28785.7,deposit,Brazil,United States,High,No
+TXN000280,CUST1019,2026-01-24 03:35:00,1978.91,withdrawal,Australia,Canada,Low,No
+TXN000778,CUST1058,2026-01-24 11:57:00,7176.94,withdrawal,Germany,Singapore,Medium,No
+TXN000482,CUST1035,2026-01-24 18:54:00,6602.83,deposit,Germany,Sweden,Medium,No
+TXN000833,CUST1017,2026-01-24 20:00:00,26893.91,transfer,Brazil,Belarus,High,No
+TXN000316,CUST1021,2026-01-25 04:02:00,132.89,transfer,South Africa,Japan,Low,No
+TXN000216,CUST1015,2026-01-25 07:08:00,13505.67,deposit,Germany,France,Low,No
+TXN000507,CUST1037,2026-01-25 13:52:00,2944.83,deposit,UAE,Singapore,Medium,No
+TXN000377,CUST1025,2026-01-25 15:33:00,6820.91,transfer,Turkey,Singapore,High,Yes
+TXN000506,CUST1037,2026-01-25 19:24:00,150.53,withdrawal,UAE,Japan,Medium,No
+TXN000412,CUST1027,2026-01-26 09:36:00,149.33,deposit,South Africa,France,Low,No
+TXN000375,CUST1025,2026-01-26 17:23:00,1203.32,transfer,Turkey,France,High,Yes
+TXN000680,CUST1051,2026-01-26 19:39:00,709.52,withdrawal,Netherlands,United States,Low,No
+TXN000361,CUST1024,2026-01-27 19:09:00,1593.2,withdrawal,Germany,Mexico,Low,No
+TXN000530,CUST1039,2026-01-27 20:06:00,568.94,transfer,United Kingdom,Germany,Low,No
+TXN000362,CUST1025,2026-01-28 12:08:00,4202.73,transfer,Turkey,Sweden,High,Yes
+TXN000251,CUST1017,2026-01-28 13:07:00,2045.13,transfer,Brazil,Mexico,High,No
+TXN000397,CUST1026,2026-01-28 14:41:00,2714.79,deposit,India,India,High,Yes
+TXN000604,CUST1045,2026-01-28 16:33:00,236.16,deposit,UAE,Canada,Low,No
+TXN000621,CUST1046,2026-01-28 20:53:00,2541.15,withdrawal,Sweden,United States,Medium,No
+TXN000341,CUST1023,2026-01-28 22:04:00,964.46,withdrawal,Netherlands,Canada,Low,No
+TXN000300,CUST1020,2026-01-29 00:26:00,174.0,withdrawal,Netherlands,Belarus,Low,No
+TXN000586,CUST1043,2026-01-29 13:20:00,140.86,withdrawal,Singapore,France,Medium,No
+TXN000558,CUST1041,2026-01-29 17:17:00,4408.09,withdrawal,United States,Germany,Low,No
+TXN000556,CUST1040,2026-01-29 22:39:00,2573.83,transfer,Sweden,Germany,Medium,No
+TXN000264,CUST1018,2026-01-29 23:52:00,14527.79,deposit,United Kingdom,Germany,Low,Yes
+TXN000468,CUST1034,2026-01-30 05:08:00,3808.72,deposit,Mexico,Netherlands,Low,No
+TXN000644,CUST1049,2026-01-30 06:58:00,4011.57,withdrawal,United Kingdom,Brazil,Low,No
+TXN000741,CUST1055,2026-01-30 07:47:00,2227.84,withdrawal,Germany,Australia,Low,No
+TXN000121,CUST1007,2026-01-30 08:21:00,17634.11,transfer,Germany,South Africa,Low,No
+TXN000237,CUST1016,2026-01-30 21:48:00,1448.76,withdrawal,South Africa,United States,Low,No
+TXN000058,CUST1004,2026-01-31 06:43:00,1558.82,withdrawal,UAE,UAE,Low,No
+TXN000738,CUST1055,2026-01-31 16:19:00,10057.25,deposit,Germany,Sweden,Low,No
+TXN000770,CUST1057,2026-01-31 22:26:00,1384.24,transfer,India,UAE,Low,No
+TXN000223,CUST1015,2026-02-01 16:37:00,1080.63,deposit,Germany,South Africa,Low,No
+TXN000161,CUST1010,2026-02-01 19:48:00,320.77,deposit,United Kingdom,Netherlands,Low,No
+TXN000776,CUST1057,2026-02-01 21:20:00,176.3,deposit,India,United Kingdom,Low,No
+TXN000838,CUST1010,2026-02-02 00:00:00,61576.16,deposit,United Kingdom,United States,Low,No
+TXN000202,CUST1014,2026-02-02 02:50:00,2114.38,transfer,United States,Canada,Low,No
+TXN000335,CUST1022,2026-02-02 12:20:00,307.64,deposit,Singapore,France,Low,No
+TXN000371,CUST1025,2026-02-02 12:23:00,8304.64,transfer,Turkey,Iran,High,Yes
+TXN000839,CUST1010,2026-02-03 02:00:00,58320.56,transfer,United Kingdom,India,Low,No
+TXN000247,CUST1017,2026-02-03 09:46:00,1072.54,transfer,Brazil,South Africa,High,No
+TXN000294,CUST1020,2026-02-03 21:36:00,304.56,withdrawal,Netherlands,Netherlands,Low,No
+TXN000752,CUST1056,2026-02-04 00:57:00,1706.86,deposit,Brazil,South Africa,High,No
+TXN000472,CUST1034,2026-02-04 01:39:00,643.45,withdrawal,Mexico,Singapore,Low,No
+TXN000605,CUST1045,2026-02-04 04:47:00,518.13,transfer,UAE,Canada,Low,No
+TXN000742,CUST1055,2026-02-04 08:37:00,4148.26,withdrawal,Germany,UAE,Low,No
+TXN000278,CUST1019,2026-02-04 09:24:00,548.79,transfer,Australia,Japan,Low,No
+TXN000524,CUST1039,2026-02-04 12:29:00,1177.4,transfer,United Kingdom,Singapore,Low,No
+TXN000478,CUST1034,2026-02-04 12:29:00,1801.04,withdrawal,Mexico,France,Low,No
+TXN000334,CUST1022,2026-02-04 14:48:00,591.91,transfer,Singapore,Myanmar,Low,No
+TXN000720,CUST1054,2026-02-04 15:38:00,1545.4,transfer,United Kingdom,Netherlands,Low,No
+TXN000297,CUST1020,2026-02-04 17:59:00,2033.12,deposit,Netherlands,South Africa,Low,No
+TXN000511,CUST1038,2026-02-05 08:52:00,8126.01,deposit,United Kingdom,Japan,Medium,No
+TXN000435,CUST1030,2026-02-05 12:05:00,652.58,deposit,France,Sweden,Low,No
+TXN000439,CUST1030,2026-02-06 07:15:00,13233.16,withdrawal,France,Germany,Low,No
+TXN000103,CUST1006,2026-02-06 08:48:00,2149.39,withdrawal,France,Australia,Medium,No
+TXN000295,CUST1020,2026-02-06 16:33:00,924.4,deposit,Netherlands,Germany,Low,No
+TXN000192,CUST1013,2026-02-06 18:22:00,1585.67,deposit,Netherlands,Canada,Low,No
+TXN000204,CUST1014,2026-02-06 20:23:00,844.53,withdrawal,United States,Turkey,Low,No
+TXN000649,CUST1049,2026-02-06 22:22:00,1836.36,withdrawal,United Kingdom,Netherlands,Low,No
+TXN000591,CUST1044,2026-02-07 03:15:00,1664.2,deposit,Australia,Singapore,Medium,No
+TXN000098,CUST1006,2026-02-08 10:42:00,379.7,transfer,France,Australia,Medium,No
+TXN000096,CUST1006,2026-02-08 13:34:00,1349.94,transfer,France,Sweden,Medium,No
+TXN000542,CUST1040,2026-02-08 13:38:00,202.55,withdrawal,Sweden,India,Medium,No
+TXN000209,CUST1014,2026-02-08 14:23:00,1124.62,withdrawal,United States,Sweden,Low,No
+TXN000538,CUST1039,2026-02-08 19:25:00,4063.53,withdrawal,United Kingdom,Japan,Low,No
+TXN000840,CUST1018,2026-02-09 00:00:00,77949.99,deposit,United Kingdom,United States,Low,Yes
+TXN000841,CUST1018,2026-02-09 02:00:00,75771.83,transfer,United Kingdom,Syria,Low,Yes
+TXN000590,CUST1044,2026-02-09 09:41:00,1121.16,withdrawal,Australia,Syria,Medium,No
+TXN000820,CUST1003,2026-02-09 11:00:00,9209.5,deposit,India,India,Low,No
+TXN000568,CUST1041,2026-02-10 06:27:00,3861.5,withdrawal,United States,Netherlands,Low,No
+TXN000214,CUST1015,2026-02-10 08:12:00,2239.9,deposit,Germany,Netherlands,Low,No
+TXN000821,CUST1003,2026-02-10 12:00:00,9685.92,deposit,India,India,Low,No
+TXN000643,CUST1049,2026-02-10 15:01:00,2146.83,deposit,United Kingdom,Australia,Low,No
+TXN000635,CUST1048,2026-02-10 16:03:00,166.62,deposit,Australia,Canada,Low,No
+TXN000729,CUST1055,2026-02-10 18:06:00,589.26,transfer,Germany,Panama,Low,No
+TXN000719,CUST1054,2026-02-10 20:59:00,688.67,deposit,United Kingdom,UAE,Low,No
+TXN000346,CUST1023,2026-02-10 22:46:00,1144.03,withdrawal,Netherlands,Australia,Low,No
+TXN000034,CUST1003,2026-02-11 01:10:00,599.34,withdrawal,India,Australia,Low,No
+TXN000780,CUST1058,2026-02-11 14:17:00,563.27,withdrawal,Germany,Netherlands,Medium,No
+TXN000158,CUST1010,2026-02-11 17:02:00,360.57,withdrawal,United Kingdom,Japan,Low,No
+TXN000822,CUST1003,2026-02-11 18:00:00,9132.54,deposit,India,India,Low,No
+TXN000323,CUST1022,2026-02-11 23:28:00,209.32,withdrawal,Singapore,Australia,Low,No
+TXN000480,CUST1034,2026-02-12 12:24:00,433.31,transfer,Mexico,United States,Low,No
+TXN000796,CUST1059,2026-02-12 13:02:00,478.05,deposit,Netherlands,United States,Medium,No
+TXN000823,CUST1003,2026-02-12 18:00:00,9974.2,deposit,India,India,Low,No
+TXN000734,CUST1055,2026-02-12 21:20:00,579.96,transfer,Germany,United States,Low,No
+TXN000419,CUST1028,2026-02-12 21:32:00,548.8,transfer,Germany,Canada,Low,No
+TXN000029,CUST1002,2026-02-12 23:21:00,203.93,deposit,Germany,United Kingdom,Low,No
+TXN000714,CUST1054,2026-02-13 23:31:00,1398.99,deposit,United Kingdom,Japan,Low,No
+TXN000706,CUST1053,2026-02-14 08:24:00,563.08,transfer,Turkey,Singapore,Low,No
+TXN000401,CUST1027,2026-02-14 10:45:00,147.93,deposit,South Africa,Germany,Low,No
+TXN000198,CUST1014,2026-02-15 05:12:00,1069.47,withdrawal,United States,South Africa,Low,No
+TXN000406,CUST1027,2026-02-15 05:59:00,125.73,withdrawal,South Africa,Australia,Low,No
+TXN000465,CUST1033,2026-02-15 09:09:00,1194.97,withdrawal,Brazil,Turkey,Low,No
+TXN000169,CUST1011,2026-02-15 10:59:00,4428.41,deposit,Japan,Canada,Low,No
+TXN000093,CUST1006,2026-02-15 13:21:00,3064.62,deposit,France,Australia,Medium,No
+TXN000429,CUST1029,2026-02-15 14:36:00,1216.71,transfer,Canada,Russia,Low,No
+TXN000713,CUST1054,2026-02-15 19:41:00,2343.78,deposit,United Kingdom,Russia,Low,No
+TXN000082,CUST1006,2026-02-15 20:36:00,2323.43,withdrawal,France,Mexico,Medium,No
+TXN000675,CUST1051,2026-02-16 05:56:00,1210.44,withdrawal,Netherlands,Australia,Low,No
+TXN000365,CUST1025,2026-02-16 07:55:00,159.54,transfer,Turkey,Japan,High,Yes
+TXN000222,CUST1015,2026-02-16 16:07:00,2330.91,withdrawal,Germany,Netherlands,Low,No
+TXN000518,CUST1038,2026-02-16 17:02:00,831.21,transfer,United Kingdom,Japan,Medium,No
+TXN000553,CUST1040,2026-02-17 03:47:00,2580.14,withdrawal,Sweden,France,Medium,No
+TXN000019,CUST1001,2026-02-17 06:59:00,1178.83,transfer,Sweden,France,Medium,Yes
+TXN000579,CUST1043,2026-02-17 22:08:00,1048.21,withdrawal,Singapore,France,Medium,No
+TXN000310,CUST1021,2026-02-18 00:39:00,3518.83,withdrawal,South Africa,Singapore,Low,No
+TXN000532,CUST1039,2026-02-18 14:14:00,571.29,deposit,United Kingdom,Germany,Low,No
+TXN000751,CUST1056,2026-02-18 15:24:00,411.45,deposit,Brazil,Belarus,High,No
+TXN000241,CUST1016,2026-02-18 17:49:00,848.83,transfer,South Africa,Singapore,Low,No
+TXN000226,CUST1015,2026-02-18 21:06:00,486.58,deposit,Germany,Netherlands,Low,No
+TXN000071,CUST1005,2026-02-19 02:42:00,816.91,withdrawal,Mexico,Singapore,Low,No
+TXN000185,CUST1013,2026-02-19 04:15:00,854.28,transfer,Netherlands,Singapore,Low,No
+TXN000255,CUST1017,2026-02-19 05:08:00,2510.34,transfer,Brazil,France,High,No
+TXN000011,CUST1001,2026-02-20 05:29:00,903.66,transfer,Sweden,Cayman Islands,Medium,Yes
+TXN000490,CUST1036,2026-02-20 07:53:00,1953.17,withdrawal,Brazil,British Virgin Islands,Low,No
+TXN000503,CUST1037,2026-02-20 08:26:00,907.23,withdrawal,UAE,UAE,Medium,No
+TXN000329,CUST1022,2026-02-20 08:40:00,985.41,deposit,Singapore,United States,Low,No
+TXN000757,CUST1056,2026-02-20 21:08:00,1159.48,withdrawal,Brazil,India,High,No
+TXN000269,CUST1018,2026-02-21 02:30:00,415.73,withdrawal,United Kingdom,Canada,Low,Yes
+TXN000277,CUST1019,2026-02-21 14:33:00,3430.66,withdrawal,Australia,Germany,Low,No
+TXN000340,CUST1023,2026-02-22 02:51:00,423.5,transfer,Netherlands,Japan,Low,No
+TXN000140,CUST1009,2026-02-22 09:55:00,955.58,withdrawal,Canada,Australia,Low,Yes
+TXN000548,CUST1040,2026-02-22 15:10:00,2607.13,deposit,Sweden,Iran,Medium,No
+TXN000794,CUST1059,2026-02-22 18:28:00,303.66,withdrawal,Netherlands,Russia,Medium,No
+TXN000328,CUST1022,2026-02-23 01:46:00,91.75,transfer,Singapore,Japan,Low,No
+TXN000293,CUST1020,2026-02-23 07:34:00,2315.59,deposit,Netherlands,India,Low,No
+TXN000327,CUST1022,2026-02-23 19:45:00,1054.44,withdrawal,Singapore,Netherlands,Low,No
+TXN000271,CUST1018,2026-02-24 01:03:00,534.18,deposit,United Kingdom,Canada,Low,Yes
+TXN000564,CUST1041,2026-02-24 02:40:00,244.37,withdrawal,United States,United Kingdom,Low,No
+TXN000021,CUST1002,2026-02-24 03:15:00,1574.76,deposit,Germany,Brazil,Low,No
+TXN000632,CUST1048,2026-02-24 09:29:00,2342.3,deposit,Australia,UAE,Low,No
+TXN000534,CUST1039,2026-02-24 18:27:00,1246.03,deposit,United Kingdom,France,Low,No
+TXN000035,CUST1003,2026-02-25 09:27:00,170.58,transfer,India,Sweden,Low,No
+TXN000232,CUST1016,2026-02-25 12:26:00,408.84,withdrawal,South Africa,Japan,Low,No
+TXN000608,CUST1046,2026-02-25 16:23:00,1372.13,withdrawal,Sweden,Myanmar,Medium,No
+TXN000409,CUST1027,2026-02-25 20:34:00,1497.67,transfer,South Africa,Germany,Low,No
+TXN000805,CUST1059,2026-02-26 06:45:00,1654.53,deposit,Netherlands,India,Medium,No
+TXN000368,CUST1025,2026-02-26 07:13:00,199.0,deposit,Turkey,United States,High,Yes
+TXN000550,CUST1040,2026-02-26 18:47:00,584.39,transfer,Sweden,Netherlands,Medium,No
+TXN000539,CUST1040,2026-02-26 19:11:00,91.1,transfer,Sweden,Canada,Medium,No
+TXN000045,CUST1004,2026-02-26 19:36:00,5263.6,transfer,UAE,United Kingdom,Low,No
+TXN000225,CUST1015,2026-02-26 20:01:00,1201.07,withdrawal,Germany,Russia,Low,No
+TXN000411,CUST1027,2026-02-26 20:16:00,2359.75,transfer,South Africa,United States,Low,No
+TXN000567,CUST1041,2026-02-26 20:42:00,585.66,transfer,United States,United Kingdom,Low,No
+TXN000260,CUST1017,2026-02-26 22:58:00,433.72,deposit,Brazil,Australia,High,No
+TXN000775,CUST1057,2026-02-27 01:06:00,4601.12,withdrawal,India,United States,Low,No
+TXN000085,CUST1006,2026-02-27 01:35:00,1956.61,withdrawal,France,UAE,Medium,No
+TXN000814,CUST1047,2026-02-27 17:00:00,9914.99,deposit,Netherlands,Netherlands,Medium,No
+TXN000188,CUST1013,2026-02-27 20:16:00,3039.73,withdrawal,Netherlands,United States,Low,No
+TXN000410,CUST1027,2026-02-28 08:12:00,370.49,deposit,South Africa,Japan,Low,No
+TXN000631,CUST1047,2026-02-28 10:26:00,2563.94,deposit,Netherlands,Brazil,Medium,No
+TXN000815,CUST1047,2026-02-28 11:00:00,9273.32,deposit,Netherlands,Netherlands,Medium,No
+TXN000348,CUST1024,2026-02-28 21:33:00,958.34,transfer,Germany,South Africa,Low,No
+TXN000028,CUST1002,2026-02-28 23:03:00,5903.81,deposit,Germany,United Kingdom,Low,No
+TXN000744,CUST1055,2026-03-01 06:32:00,2015.71,withdrawal,Germany,Mexico,Low,No
+TXN000156,CUST1010,2026-03-01 11:26:00,1867.92,deposit,United Kingdom,Mexico,Low,No
+TXN000816,CUST1047,2026-03-01 13:00:00,9969.52,deposit,Netherlands,Netherlands,Medium,No
+TXN000304,CUST1021,2026-03-01 14:39:00,1259.93,deposit,South Africa,North Korea,Low,No
+TXN000791,CUST1058,2026-03-01 15:55:00,3124.25,withdrawal,Germany,India,Medium,No
+TXN000652,CUST1049,2026-03-01 16:22:00,236.96,deposit,United Kingdom,France,Low,No
+TXN000707,CUST1053,2026-03-02 01:11:00,510.37,transfer,Turkey,Turkey,Low,No
+TXN000234,CUST1016,2026-03-02 02:05:00,1471.39,withdrawal,South Africa,United Kingdom,Low,No
+TXN000026,CUST1002,2026-03-02 07:50:00,2833.42,deposit,Germany,Australia,Low,No
+TXN000383,CUST1025,2026-03-02 08:41:00,3332.28,transfer,Turkey,Singapore,High,Yes
+TXN000696,CUST1052,2026-03-02 09:05:00,1033.44,transfer,France,United States,Medium,No
+TXN000817,CUST1047,2026-03-02 15:00:00,9803.99,deposit,Netherlands,Netherlands,Medium,No
+TXN000124,CUST1008,2026-03-02 20:45:00,622.46,deposit,Netherlands,United States,Low,No
+TXN000078,CUST1005,2026-03-02 23:10:00,2959.04,transfer,Mexico,Canada,Low,No
+TXN000136,CUST1008,2026-03-03 03:52:00,96.53,deposit,Netherlands,Russia,Low,No
+TXN000459,CUST1033,2026-03-03 07:44:00,1364.09,withdrawal,Brazil,France,Low,No
+TXN000818,CUST1047,2026-03-03 10:00:00,9412.33,deposit,Netherlands,Netherlands,Medium,No
+TXN000415,CUST1028,2026-03-03 10:59:00,1160.82,withdrawal,Germany,Brazil,Low,No
+TXN000135,CUST1008,2026-03-03 14:21:00,2346.55,withdrawal,Netherlands,UAE,Low,No
+TXN000038,CUST1003,2026-03-03 16:58:00,1935.87,deposit,India,Germany,Low,No
+TXN000731,CUST1055,2026-03-04 02:21:00,1075.23,withdrawal,Germany,Japan,Low,No
+TXN000392,CUST1026,2026-03-04 06:15:00,1517.09,deposit,India,Brazil,High,Yes
+TXN000200,CUST1014,2026-03-04 09:47:00,5080.67,withdrawal,United States,United Kingdom,Low,No
+TXN000528,CUST1039,2026-03-04 11:30:00,922.2,withdrawal,United Kingdom,Russia,Low,No
+TXN000819,CUST1047,2026-03-04 16:00:00,9298.61,deposit,Netherlands,Netherlands,Medium,No
+TXN000017,CUST1001,2026-03-05 02:48:00,109.67,deposit,Sweden,Germany,Medium,Yes
+TXN000785,CUST1058,2026-03-05 03:56:00,600.36,deposit,Germany,United States,Medium,No
+TXN000036,CUST1003,2026-03-05 04:12:00,1190.67,transfer,India,UAE,Low,No
+TXN000566,CUST1041,2026-03-05 10:37:00,878.41,transfer,United States,North Korea,Low,No
+TXN000570,CUST1042,2026-03-05 10:57:00,169.36,deposit,Canada,United States,Low,No
+TXN000252,CUST1017,2026-03-05 16:42:00,6900.07,withdrawal,Brazil,Turkey,High,No
+TXN000665,CUST1050,2026-03-05 20:20:00,617.39,transfer,Singapore,South Africa,Low,No
+TXN000750,CUST1056,2026-03-06 02:08:00,4664.85,withdrawal,Brazil,Australia,High,No
+TXN000134,CUST1008,2026-03-06 03:55:00,14367.63,withdrawal,Netherlands,Cayman Islands,Low,No
+TXN000171,CUST1012,2026-03-06 04:28:00,1909.36,withdrawal,Turkey,Japan,Low,Yes
+TXN000689,CUST1051,2026-03-06 21:16:00,328.66,withdrawal,Netherlands,Belarus,Low,No
+TXN000711,CUST1053,2026-03-06 22:43:00,403.9,deposit,Turkey,Syria,Low,No
+TXN000467,CUST1034,2026-03-06 23:41:00,1636.63,deposit,Mexico,Netherlands,Low,No
+TXN000344,CUST1023,2026-03-07 00:23:00,260.49,withdrawal,Netherlands,Japan,Low,No
+TXN000083,CUST1006,2026-03-07 12:15:00,392.06,deposit,France,Mexico,Medium,No
+TXN000515,CUST1038,2026-03-08 04:40:00,790.55,transfer,United Kingdom,Brazil,Medium,No
+TXN000771,CUST1057,2026-03-08 06:44:00,3977.3,deposit,India,Japan,Low,No
+TXN000735,CUST1055,2026-03-08 09:16:00,609.52,withdrawal,Germany,Australia,Low,No
+TXN000367,CUST1025,2026-03-08 09:31:00,442.47,transfer,Turkey,British Virgin Islands,High,Yes
+TXN000194,CUST1013,2026-03-08 09:49:00,2334.5,withdrawal,Netherlands,Singapore,Low,No
+TXN000462,CUST1033,2026-03-08 14:06:00,395.51,withdrawal,Brazil,Netherlands,Low,No
+TXN000525,CUST1039,2026-03-09 04:22:00,1115.12,deposit,United Kingdom,Netherlands,Low,No
+TXN000596,CUST1044,2026-03-09 13:27:00,1789.88,transfer,Australia,United Kingdom,Medium,No
+TXN000829,CUST1059,2026-03-09 16:00:00,9106.36,deposit,Netherlands,Netherlands,Medium,No
+TXN000176,CUST1012,2026-03-09 18:21:00,1256.67,deposit,Turkey,Netherlands,Low,Yes
+TXN000830,CUST1059,2026-03-10 14:00:00,9145.18,deposit,Netherlands,Netherlands,Medium,No
+TXN000373,CUST1025,2026-03-10 14:48:00,1086.19,transfer,Turkey,Singapore,High,Yes
+TXN000114,CUST1007,2026-03-10 20:21:00,2396.27,withdrawal,Germany,British Virgin Islands,Low,No
+TXN000039,CUST1003,2026-03-11 02:54:00,363.83,deposit,India,South Africa,Low,No
+TXN000551,CUST1040,2026-03-11 03:36:00,1972.88,withdrawal,Sweden,South Africa,Medium,No
+TXN000343,CUST1023,2026-03-11 07:07:00,564.32,deposit,Netherlands,Germany,Low,No
+TXN000376,CUST1025,2026-03-11 12:32:00,390.12,deposit,Turkey,Iran,High,Yes
+TXN000428,CUST1029,2026-03-11 14:51:00,531.24,transfer,Canada,Myanmar,Low,No
+TXN000808,CUST1033,2026-03-11 16:00:00,9780.3,deposit,Brazil,Brazil,Low,No
+TXN000380,CUST1025,2026-03-11 17:31:00,872.7,withdrawal,Turkey,Canada,High,Yes
+TXN000831,CUST1059,2026-03-11 18:00:00,9056.55,deposit,Netherlands,Netherlands,Medium,No
+TXN000263,CUST1018,2026-03-11 20:07:00,3467.28,withdrawal,United Kingdom,France,Low,Yes
+TXN000168,CUST1011,2026-03-11 23:56:00,195.77,withdrawal,Japan,UAE,Low,No
+TXN000715,CUST1054,2026-03-12 05:04:00,177.88,withdrawal,United Kingdom,South Africa,Low,No
+TXN000809,CUST1033,2026-03-12 10:00:00,9691.13,deposit,Brazil,Brazil,Low,No
+TXN000498,CUST1037,2026-03-12 13:06:00,942.99,transfer,UAE,Panama,Medium,No
+TXN000565,CUST1041,2026-03-12 23:17:00,3323.7,withdrawal,United States,Japan,Low,No
+TXN000810,CUST1033,2026-03-13 10:00:00,9729.76,deposit,Brazil,Brazil,Low,No
+TXN000788,CUST1058,2026-03-13 16:44:00,1469.33,withdrawal,Germany,United Kingdom,Medium,No
+TXN000523,CUST1039,2026-03-13 17:37:00,24053.4,withdrawal,United Kingdom,France,Low,No
+TXN000845,CUST1039,2026-03-14 05:00:00,24718.71,deposit,United Kingdom,Mexico,Low,No
+TXN000811,CUST1033,2026-03-14 10:00:00,9103.45,deposit,Brazil,Brazil,Low,No
+TXN000070,CUST1005,2026-03-14 17:43:00,10680.25,withdrawal,Mexico,France,Low,No
+TXN000843,CUST1039,2026-03-14 18:00:00,17292.46,transfer,United Kingdom,United States,Low,No
+TXN000842,CUST1039,2026-03-14 20:00:00,19978.69,transfer,United Kingdom,Japan,Low,No
+TXN000844,CUST1039,2026-03-14 23:00:00,24392.93,withdrawal,United Kingdom,Sweden,Low,No
+TXN000648,CUST1049,2026-03-15 07:40:00,149.43,deposit,United Kingdom,Sweden,Low,No
+TXN000477,CUST1034,2026-03-15 08:52:00,5579.0,deposit,Mexico,Australia,Low,No
+TXN000177,CUST1012,2026-03-15 14:00:00,2427.35,transfer,Turkey,Australia,Low,Yes
+TXN000424,CUST1028,2026-03-15 14:33:00,56.49,transfer,Germany,United Kingdom,Low,No
+TXN000312,CUST1021,2026-03-15 17:32:00,5666.68,transfer,South Africa,Sweden,Low,No
+TXN000812,CUST1033,2026-03-15 18:00:00,9599.95,deposit,Brazil,Brazil,Low,No
+TXN000592,CUST1044,2026-03-16 00:23:00,573.8,withdrawal,Australia,Germany,Medium,No
+TXN000437,CUST1030,2026-03-16 04:46:00,661.7,deposit,France,United States,Low,No
+TXN000246,CUST1017,2026-03-16 06:24:00,329.3,deposit,Brazil,Japan,High,No
+TXN000745,CUST1055,2026-03-16 09:26:00,3944.23,deposit,Germany,Myanmar,Low,No
+TXN000813,CUST1033,2026-03-16 13:00:00,9503.61,deposit,Brazil,Brazil,Low,No
+TXN000306,CUST1021,2026-03-16 13:07:00,1189.18,withdrawal,South Africa,France,Low,No
+TXN000199,CUST1014,2026-03-16 16:58:00,1262.43,withdrawal,United States,Turkey,Low,No
+TXN000391,CUST1026,2026-03-17 10:34:00,404.58,transfer,India,Canada,High,Yes
+TXN000180,CUST1012,2026-03-17 12:20:00,14180.74,transfer,Turkey,Netherlands,Low,Yes
+TXN000461,CUST1033,2026-03-17 20:22:00,631.92,transfer,Brazil,Brazil,Low,No
+TXN000405,CUST1027,2026-03-17 23:46:00,438.82,deposit,South Africa,United States,Low,No
+TXN000370,CUST1025,2026-03-18 00:54:00,299.51,withdrawal,Turkey,Turkey,High,Yes
+TXN000536,CUST1039,2026-03-18 05:23:00,6666.11,deposit,United Kingdom,India,Low,No
+TXN000010,CUST1001,2026-03-18 08:49:00,418.75,withdrawal,Sweden,United Kingdom,Medium,Yes
+TXN000117,CUST1007,2026-03-18 15:29:00,433.81,withdrawal,Germany,Singapore,Low,No
+TXN000597,CUST1044,2026-03-18 17:39:00,142.15,withdrawal,Australia,UAE,Medium,No
+TXN000519,CUST1038,2026-03-18 19:40:00,2528.67,deposit,United Kingdom,United Kingdom,Medium,No
+TXN000695,CUST1052,2026-03-18 21:55:00,848.28,deposit,France,Singapore,Medium,No
+TXN000129,CUST1008,2026-03-18 22:11:00,2478.77,withdrawal,Netherlands,Mexico,Low,No
+TXN000037,CUST1003,2026-03-19 01:47:00,306.51,transfer,India,UAE,Low,No
+TXN000552,CUST1040,2026-03-19 01:48:00,253.01,deposit,Sweden,Sweden,Medium,No
+TXN000025,CUST1002,2026-03-19 04:46:00,2703.55,transfer,Germany,Singapore,Low,No
+TXN000219,CUST1015,2026-03-19 08:51:00,4401.64,deposit,Germany,Mexico,Low,No
+TXN000488,CUST1036,2026-03-19 10:24:00,1250.47,transfer,Brazil,Germany,Low,No
+TXN000014,CUST1001,2026-03-19 16:58:00,1352.21,withdrawal,Sweden,Panama,Medium,Yes
+TXN000469,CUST1034,2026-03-19 20:03:00,594.65,transfer,Mexico,United Kingdom,Low,No
+TXN000289,CUST1020,2026-03-19 23:56:00,534.19,transfer,Netherlands,Japan,Low,No
+TXN000676,CUST1051,2026-03-20 12:06:00,3938.58,transfer,Netherlands,Singapore,Low,No
+TXN000513,CUST1038,2026-03-21 00:46:00,180.59,withdrawal,United Kingdom,France,Medium,No
+TXN000032,CUST1002,2026-03-21 03:03:00,334.07,deposit,Germany,Sweden,Low,No
+TXN000402,CUST1027,2026-03-21 05:26:00,2104.92,withdrawal,South Africa,Netherlands,Low,No
+TXN000127,CUST1008,2026-03-21 10:22:00,300.88,withdrawal,Netherlands,Canada,Low,No
+TXN000088,CUST1006,2026-03-21 14:57:00,1935.04,withdrawal,France,India,Medium,No
+TXN000685,CUST1051,2026-03-21 15:09:00,662.34,withdrawal,Netherlands,Iran,Low,No
+TXN000694,CUST1052,2026-03-22 01:53:00,3573.09,withdrawal,France,Sweden,Medium,No
+TXN000345,CUST1023,2026-03-22 04:39:00,11587.36,withdrawal,Netherlands,United Kingdom,Low,No
+TXN000217,CUST1015,2026-03-22 06:37:00,327.92,withdrawal,Germany,Turkey,Low,No
+TXN000049,CUST1004,2026-03-22 09:59:00,2802.28,withdrawal,UAE,Germany,Low,No
+TXN000721,CUST1054,2026-03-22 11:22:00,1638.19,transfer,United Kingdom,Brazil,Low,No
+TXN000172,CUST1012,2026-03-22 17:24:00,1392.52,deposit,Turkey,Japan,Low,Yes
+TXN000683,CUST1051,2026-03-22 23:59:00,7298.96,transfer,Netherlands,Canada,Low,No
+TXN000001,CUST1000,2026-03-23 07:43:00,740.11,deposit,Mexico,UAE,Low,No
+TXN000240,CUST1016,2026-03-23 11:07:00,463.06,deposit,South Africa,Singapore,Low,No
+TXN000790,CUST1058,2026-03-23 19:03:00,235.95,transfer,Germany,Myanmar,Medium,No
+TXN000740,CUST1055,2026-03-24 05:43:00,712.55,deposit,Germany,United Kingdom,Low,No
+TXN000372,CUST1025,2026-03-24 06:23:00,3158.86,withdrawal,Turkey,United Kingdom,High,Yes
+TXN000284,CUST1020,2026-03-24 12:41:00,140.36,transfer,Netherlands,Germany,Low,No
+TXN000059,CUST1004,2026-03-24 13:39:00,465.34,deposit,UAE,France,Low,No
+TXN000256,CUST1017,2026-03-24 21:51:00,677.59,transfer,Brazil,Australia,High,No
+TXN000692,CUST1052,2026-03-25 01:09:00,7048.71,deposit,France,United Kingdom,Medium,No
+TXN000705,CUST1053,2026-03-25 03:50:00,519.17,withdrawal,Turkey,South Africa,Low,No
+TXN000512,CUST1038,2026-03-25 06:37:00,803.11,transfer,United Kingdom,Germany,Medium,No
+TXN000618,CUST1046,2026-03-25 09:47:00,1982.24,withdrawal,Sweden,Netherlands,Medium,No
+TXN000650,CUST1049,2026-03-25 16:20:00,1407.01,deposit,United Kingdom,Germany,Low,No
+TXN000267,CUST1018,2026-03-25 18:28:00,1366.5,transfer,United Kingdom,Singapore,Low,Yes
+TXN000521,CUST1039,2026-03-25 20:43:00,794.2,withdrawal,United Kingdom,Japan,Low,No
+TXN000485,CUST1035,2026-03-25 21:02:00,1534.5,deposit,Germany,Brazil,Medium,No
+TXN000333,CUST1022,2026-03-26 01:38:00,355.01,withdrawal,Singapore,India,Low,No
+TXN000855,CUST1049,2026-03-26 02:00:00,13939.85,deposit,United Kingdom,Canada,Low,No
+TXN000466,CUST1033,2026-03-26 07:31:00,618.2,withdrawal,Brazil,Japan,Low,No
+TXN000149,CUST1009,2026-03-26 09:28:00,241.52,withdrawal,Canada,Mexico,Low,Yes
+TXN000856,CUST1049,2026-03-26 10:00:00,14133.56,deposit,United Kingdom,Singapore,Low,No
+TXN000593,CUST1044,2026-03-26 13:23:00,430.97,withdrawal,Australia,Germany,Medium,No
+TXN000853,CUST1049,2026-03-26 16:00:00,11739.35,deposit,United Kingdom,Brazil,Low,No
+TXN000854,CUST1049,2026-03-26 16:00:00,10709.3,transfer,United Kingdom,Australia,Low,No
+TXN000857,CUST1049,2026-03-26 17:00:00,22002.7,transfer,United Kingdom,UAE,Low,No
+TXN000852,CUST1049,2026-03-26 17:00:00,14087.45,transfer,United Kingdom,Canada,Low,No
+TXN000141,CUST1009,2026-03-26 19:03:00,2010.19,deposit,Canada,United Kingdom,Low,Yes
+TXN000723,CUST1055,2026-03-27 06:54:00,886.84,transfer,Germany,Turkey,Low,No
+TXN000501,CUST1037,2026-03-27 16:10:00,143.89,deposit,UAE,Germany,Medium,No
+TXN000697,CUST1052,2026-03-27 16:51:00,2464.6,deposit,France,Singapore,Medium,No
+TXN000426,CUST1029,2026-03-27 17:09:00,859.5,withdrawal,Canada,South Africa,Low,No
+TXN000274,CUST1019,2026-03-27 20:12:00,1313.53,transfer,Australia,India,Low,No
+TXN000347,CUST1023,2026-03-28 02:08:00,473.58,withdrawal,Netherlands,United Kingdom,Low,No
+TXN000069,CUST1005,2026-03-28 06:16:00,2940.9,deposit,Mexico,British Virgin Islands,Low,No
+TXN000258,CUST1017,2026-03-28 13:36:00,1113.33,withdrawal,Brazil,Australia,High,No
+TXN000137,CUST1008,2026-03-28 20:43:00,1371.62,transfer,Netherlands,Myanmar,Low,No
+TXN000110,CUST1007,2026-03-28 21:58:00,50000.0,transfer,Germany,Australia,Low,No
+TXN000787,CUST1058,2026-03-28 23:36:00,2565.81,withdrawal,Germany,Mexico,Medium,No
+TXN000126,CUST1008,2026-03-29 11:30:00,1184.57,withdrawal,Netherlands,Japan,Low,No
+TXN000197,CUST1013,2026-03-29 11:46:00,2688.54,withdrawal,Netherlands,Brazil,Low,No
+TXN000273,CUST1018,2026-03-29 17:50:00,583.53,withdrawal,United Kingdom,United States,Low,Yes
+TXN000041,CUST1003,2026-03-29 19:02:00,428.42,transfer,India,Australia,Low,No
+TXN000005,CUST1000,2026-03-30 13:57:00,1500.07,deposit,Mexico,Japan,Low,No
+TXN000042,CUST1003,2026-03-30 18:33:00,745.11,deposit,India,Brazil,Low,No
+TXN000417,CUST1028,2026-03-30 23:36:00,691.27,transfer,Germany,Panama,Low,No
+TXN000153,CUST1009,2026-03-31 00:48:00,177.11,transfer,Canada,Canada,Low,Yes
+TXN000349,CUST1024,2026-03-31 05:49:00,841.21,transfer,Germany,Australia,Low,No
+TXN000640,CUST1048,2026-03-31 08:58:00,1357.28,deposit,Australia,United States,Low,No
+TXN000755,CUST1056,2026-03-31 09:10:00,5085.47,withdrawal,Brazil,Iran,High,No
+TXN000190,CUST1013,2026-03-31 09:40:00,477.47,withdrawal,Netherlands,Canada,Low,No
+TXN000022,CUST1002,2026-03-31 17:14:00,1051.89,deposit,Germany,United States,Low,No
+TXN000210,CUST1014,2026-03-31 23:46:00,2485.78,transfer,United States,India,Low,No
+TXN000270,CUST1018,2026-04-01 01:22:00,400.35,withdrawal,United Kingdom,Canada,Low,Yes
+TXN000540,CUST1040,2026-04-01 02:43:00,726.89,deposit,Sweden,UAE,Medium,No
+TXN000619,CUST1046,2026-04-01 15:49:00,1368.96,deposit,Sweden,Sweden,Medium,No
+TXN000627,CUST1047,2026-04-01 18:03:00,1051.54,deposit,Netherlands,Germany,Medium,No
+TXN000229,CUST1016,2026-04-02 16:18:00,745.71,withdrawal,South Africa,Singapore,Low,No
+TXN000139,CUST1009,2026-04-02 19:14:00,423.68,withdrawal,Canada,Australia,Low,Yes
+TXN000253,CUST1017,2026-04-03 01:00:00,962.46,deposit,Brazil,Turkey,High,No
+TXN000279,CUST1019,2026-04-03 01:50:00,373.12,deposit,Australia,Japan,Low,No
+TXN000238,CUST1016,2026-04-03 09:22:00,192.92,deposit,South Africa,South Africa,Low,No
+TXN000517,CUST1038,2026-04-03 15:37:00,1027.46,transfer,United Kingdom,Sweden,Medium,No
+TXN000800,CUST1059,2026-04-03 15:45:00,1673.16,deposit,Netherlands,Netherlands,Medium,No
+TXN000296,CUST1020,2026-04-04 04:55:00,1266.93,withdrawal,Netherlands,Mexico,Low,No
+TXN000051,CUST1004,2026-04-04 06:45:00,224.85,transfer,UAE,Mexico,Low,No
+TXN000659,CUST1050,2026-04-04 07:01:00,590.37,withdrawal,Singapore,United States,Low,No
+TXN000797,CUST1059,2026-04-04 19:40:00,1038.26,transfer,Netherlands,South Africa,Medium,No
+TXN000602,CUST1044,2026-04-05 01:19:00,8091.5,deposit,Australia,Germany,Medium,No
+TXN000588,CUST1044,2026-04-05 09:49:00,1346.2,transfer,Australia,United States,Medium,No
+TXN000422,CUST1028,2026-04-05 11:26:00,2070.95,transfer,Germany,Netherlands,Low,No
+TXN000250,CUST1017,2026-04-05 14:26:00,406.39,deposit,Brazil,South Africa,High,No
+TXN000708,CUST1053,2026-04-05 21:44:00,4567.95,withdrawal,Turkey,Australia,Low,No
+TXN000374,CUST1025,2026-04-06 03:08:00,6476.48,withdrawal,Turkey,Australia,High,Yes
+TXN000338,CUST1023,2026-04-06 09:44:00,2007.92,deposit,Netherlands,Netherlands,Low,No
+TXN000413,CUST1028,2026-04-06 20:57:00,256.41,transfer,Germany,Australia,Low,No
+TXN000441,CUST1030,2026-04-07 00:15:00,741.57,transfer,France,UAE,Low,No
+TXN000224,CUST1015,2026-04-07 01:46:00,373.64,withdrawal,Germany,Sweden,Low,No
+TXN000660,CUST1050,2026-04-07 06:51:00,1230.71,deposit,Singapore,Mexico,Low,No
+TXN000666,CUST1050,2026-04-07 11:14:00,4948.83,withdrawal,Singapore,Germany,Low,No
+TXN000379,CUST1025,2026-04-07 23:53:00,315.86,transfer,Turkey,Brazil,High,Yes
+TXN000545,CUST1040,2026-04-08 01:55:00,8979.72,withdrawal,Sweden,United States,Medium,No
+TXN000768,CUST1057,2026-04-08 03:18:00,1371.87,withdrawal,India,UAE,Low,No
+TXN000762,CUST1056,2026-04-09 01:38:00,757.99,transfer,Brazil,United Kingdom,High,No
+TXN000291,CUST1020,2026-04-09 05:46:00,1160.23,withdrawal,Netherlands,Australia,Low,No
+TXN000703,CUST1053,2026-04-09 18:33:00,510.15,withdrawal,Turkey,United Kingdom,Low,No
+TXN000228,CUST1016,2026-04-09 20:37:00,407.24,withdrawal,South Africa,Japan,Low,No
+TXN000179,CUST1012,2026-04-09 22:25:00,248.3,transfer,Turkey,Japan,Low,Yes
+TXN000700,CUST1053,2026-04-10 04:53:00,1980.18,transfer,Turkey,Japan,Low,No
+TXN000142,CUST1009,2026-04-10 06:16:00,3099.22,deposit,Canada,Germany,Low,Yes
+TXN000090,CUST1006,2026-04-10 07:17:00,396.96,deposit,France,Canada,Medium,No
+TXN000358,CUST1024,2026-04-10 17:18:00,7894.81,withdrawal,Germany,Canada,Low,No
+TXN000023,CUST1002,2026-04-11 01:14:00,269.77,withdrawal,Germany,Iran,Low,No
+TXN000748,CUST1056,2026-04-11 05:20:00,897.36,withdrawal,Brazil,United States,High,No
+TXN000385,CUST1025,2026-04-11 23:39:00,204.74,deposit,Turkey,Australia,High,Yes
+TXN000495,CUST1037,2026-04-12 04:47:00,7419.18,deposit,UAE,Japan,Medium,No
+TXN000053,CUST1004,2026-04-12 13:53:00,1566.16,withdrawal,UAE,UAE,Low,No
+TXN000268,CUST1018,2026-04-12 19:20:00,15180.45,deposit,United Kingdom,Japan,Low,Yes
+TXN000806,CUST1059,2026-04-12 21:37:00,1897.14,withdrawal,Netherlands,India,Medium,No
+TXN000013,CUST1001,2026-04-13 16:38:00,10545.17,deposit,Sweden,Brazil,Medium,Yes
+TXN000670,CUST1050,2026-04-13 18:06:00,6225.28,withdrawal,Singapore,Germany,Low,No
+TXN000533,CUST1039,2026-04-13 21:27:00,466.19,deposit,United Kingdom,Singapore,Low,No
+TXN000354,CUST1024,2026-04-14 05:37:00,788.35,deposit,Germany,Germany,Low,No
+TXN000727,CUST1055,2026-04-14 08:27:00,1053.89,withdrawal,Germany,Japan,Low,No
+TXN000793,CUST1059,2026-04-14 12:25:00,10056.4,withdrawal,Netherlands,United Kingdom,Medium,No
+TXN000101,CUST1006,2026-04-14 13:08:00,278.23,deposit,France,Germany,Medium,No
+TXN000242,CUST1016,2026-04-14 17:01:00,1592.55,deposit,South Africa,Canada,Low,No
+TXN000404,CUST1027,2026-04-15 01:58:00,2174.86,deposit,South Africa,Singapore,Low,No
+TXN000587,CUST1043,2026-04-15 02:15:00,217.5,transfer,Singapore,Singapore,Medium,No
+TXN000272,CUST1018,2026-04-15 02:39:00,85.74,withdrawal,United Kingdom,Australia,Low,Yes
+TXN000434,CUST1030,2026-04-15 13:23:00,610.86,withdrawal,France,Australia,Low,No
+TXN000730,CUST1055,2026-04-15 19:38:00,1434.46,deposit,Germany,Mexico,Low,No
+TXN000761,CUST1056,2026-04-16 01:24:00,14704.45,transfer,Brazil,Canada,High,No
+TXN000575,CUST1042,2026-04-16 05:03:00,8397.99,transfer,Canada,Canada,Low,No
+TXN000781,CUST1058,2026-04-16 05:07:00,10481.72,deposit,Germany,Mexico,Medium,No
+TXN000583,CUST1043,2026-04-16 05:28:00,708.87,transfer,Singapore,France,Medium,No
+TXN000403,CUST1027,2026-04-16 06:48:00,495.15,withdrawal,South Africa,Japan,Low,No
+TXN000266,CUST1018,2026-04-17 02:11:00,3123.74,withdrawal,United Kingdom,Netherlands,Low,Yes
+TXN000561,CUST1041,2026-04-17 04:44:00,2234.39,deposit,United States,France,Low,No
+TXN000681,CUST1051,2026-04-17 05:38:00,642.52,deposit,Netherlands,Germany,Low,No
+TXN000077,CUST1005,2026-04-17 10:29:00,1528.48,transfer,Mexico,France,Low,No
+TXN000436,CUST1030,2026-04-17 11:07:00,1760.48,withdrawal,France,South Africa,Low,No
+TXN000547,CUST1040,2026-04-17 15:26:00,5043.55,transfer,Sweden,Australia,Medium,No
+TXN000193,CUST1013,2026-04-18 12:17:00,2908.62,transfer,Netherlands,Iran,Low,No
+TXN000473,CUST1034,2026-04-18 15:01:00,1724.62,withdrawal,Mexico,Belarus,Low,No
+TXN000018,CUST1001,2026-04-18 15:35:00,1062.29,transfer,Sweden,South Africa,Medium,Yes
+TXN000160,CUST1010,2026-04-18 17:29:00,22.43,transfer,United Kingdom,France,Low,No
+TXN000807,CUST1059,2026-04-18 18:32:00,2172.69,deposit,Netherlands,India,Medium,No
+TXN000355,CUST1024,2026-04-18 19:46:00,69.25,transfer,Germany,Japan,Low,No
+TXN000281,CUST1019,2026-04-18 19:55:00,224.91,transfer,Australia,UAE,Low,No
+TXN000520,CUST1038,2026-04-18 21:22:00,10084.42,deposit,United Kingdom,South Africa,Medium,No
+TXN000072,CUST1005,2026-04-19 03:46:00,443.86,withdrawal,Mexico,Sweden,Low,No
+TXN000282,CUST1019,2026-04-19 04:58:00,9874.89,transfer,Australia,Mexico,Low,No
+TXN000215,CUST1015,2026-04-19 06:41:00,410.81,deposit,Germany,United States,Low,No
+TXN000283,CUST1020,2026-04-19 12:08:00,624.52,withdrawal,Netherlands,United Kingdom,Low,No
+TXN000390,CUST1026,2026-04-19 15:33:00,1162.38,withdrawal,India,Germany,High,Yes
+TXN000175,CUST1012,2026-04-19 20:09:00,690.64,deposit,Turkey,United States,Low,Yes
+TXN000079,CUST1005,2026-04-19 20:39:00,1113.88,transfer,Mexico,Turkey,Low,No
+TXN000789,CUST1058,2026-04-19 23:15:00,557.3,deposit,Germany,Australia,Medium,No
+TXN000423,CUST1028,2026-04-20 06:48:00,6185.0,deposit,Germany,South Africa,Low,No
+TXN000073,CUST1005,2026-04-20 13:20:00,377.13,transfer,Mexico,Canada,Low,No
+TXN000693,CUST1052,2026-04-21 11:51:00,330.95,deposit,France,Singapore,Medium,No
+TXN000449,CUST1032,2026-04-21 12:50:00,843.09,withdrawal,Netherlands,Australia,Low,No
+TXN000286,CUST1020,2026-04-21 13:32:00,955.8,withdrawal,Netherlands,Japan,Low,No
+TXN000773,CUST1057,2026-04-21 15:09:00,1286.35,deposit,India,Sweden,Low,No
+TXN000400,CUST1027,2026-04-21 16:14:00,2701.78,deposit,South Africa,United States,Low,No
+TXN000457,CUST1033,2026-04-21 17:13:00,2343.35,withdrawal,Brazil,Japan,Low,No
+TXN000044,CUST1004,2026-04-21 20:19:00,1440.8,deposit,UAE,United Kingdom,Low,No
+TXN000330,CUST1022,2026-04-21 20:25:00,229.21,deposit,Singapore,Germany,Low,No
+TXN000043,CUST1004,2026-04-21 22:20:00,250.38,deposit,UAE,India,Low,No
+TXN000061,CUST1005,2026-04-21 23:51:00,262.55,transfer,Mexico,Turkey,Low,No
+TXN000249,CUST1017,2026-04-22 02:17:00,1615.28,withdrawal,Brazil,Australia,High,No
+TXN000040,CUST1003,2026-04-22 07:25:00,7043.93,deposit,India,South Africa,Low,No
+TXN000582,CUST1043,2026-04-23 04:04:00,1313.38,transfer,Singapore,United States,Medium,No
+TXN000448,CUST1032,2026-04-23 13:35:00,1623.46,transfer,Netherlands,Japan,Low,No
+TXN000783,CUST1058,2026-04-23 14:11:00,78.37,transfer,Germany,Japan,Medium,No
+TXN000292,CUST1020,2026-04-23 23:15:00,639.01,withdrawal,Netherlands,Singapore,Low,No
+TXN000386,CUST1025,2026-04-24 07:02:00,2155.04,deposit,Turkey,United Kingdom,High,Yes
+TXN000187,CUST1013,2026-04-24 07:31:00,540.64,deposit,Netherlands,Germany,Low,No
+TXN000578,CUST1043,2026-04-24 14:00:00,1770.4,deposit,Singapore,Panama,Medium,No
+TXN000493,CUST1037,2026-04-24 18:42:00,10492.64,withdrawal,UAE,Singapore,Medium,No
+TXN000479,CUST1034,2026-04-25 02:41:00,10427.01,deposit,Mexico,United States,Low,No
+TXN000677,CUST1051,2026-04-25 07:10:00,589.49,withdrawal,Netherlands,United States,Low,No
+TXN000722,CUST1054,2026-04-26 02:18:00,2416.93,deposit,United Kingdom,Iran,Low,No
+TXN000573,CUST1042,2026-04-26 04:56:00,9006.96,withdrawal,Canada,Germany,Low,No
+TXN000709,CUST1053,2026-04-26 07:03:00,6030.62,withdrawal,Turkey,Canada,Low,No
+TXN000212,CUST1014,2026-04-26 11:13:00,1618.09,withdrawal,United States,France,Low,No
+TXN000144,CUST1009,2026-04-26 19:30:00,734.07,withdrawal,Canada,Turkey,Low,Yes
+TXN000754,CUST1056,2026-04-27 11:19:00,1135.12,transfer,Brazil,India,High,No
+TXN000510,CUST1038,2026-04-27 20:31:00,732.94,withdrawal,United Kingdom,France,Medium,No
+TXN000765,CUST1057,2026-04-27 21:40:00,978.13,transfer,India,British Virgin Islands,Low,No
+TXN000173,CUST1012,2026-04-28 07:36:00,533.65,deposit,Turkey,Australia,Low,Yes
+TXN000112,CUST1007,2026-04-28 09:54:00,4284.16,transfer,Germany,United Kingdom,Low,No
+TXN000600,CUST1044,2026-04-28 13:46:00,1491.05,deposit,Australia,France,Medium,No
+TXN000163,CUST1010,2026-04-28 15:07:00,245.34,transfer,United Kingdom,Syria,Low,No
+TXN000576,CUST1042,2026-04-29 07:27:00,1412.65,deposit,Canada,United Kingdom,Low,No
+TXN000108,CUST1007,2026-04-29 08:49:00,2031.53,transfer,Germany,Singapore,Low,No
+TXN000625,CUST1047,2026-04-29 11:29:00,4355.21,transfer,Netherlands,United Kingdom,Medium,No
+TXN000150,CUST1009,2026-04-29 12:17:00,3299.2,withdrawal,Canada,Netherlands,Low,Yes
+TXN000285,CUST1020,2026-04-29 23:43:00,5567.2,transfer,Netherlands,United Kingdom,Low,No
+TXN000183,CUST1013,2026-04-30 03:28:00,1536.39,deposit,Netherlands,Brazil,Low,No
+TXN000718,CUST1054,2026-04-30 06:17:00,525.66,transfer,United Kingdom,Netherlands,Low,No
+TXN000559,CUST1041,2026-04-30 09:18:00,299.68,transfer,United States,Sweden,Low,No
+TXN000145,CUST1009,2026-04-30 09:44:00,620.21,transfer,Canada,United Kingdom,Low,Yes
+TXN000055,CUST1004,2026-04-30 13:35:00,1661.93,transfer,UAE,North Korea,Low,No
+TXN000663,CUST1050,2026-04-30 21:25:00,756.72,withdrawal,Singapore,Japan,Low,No
